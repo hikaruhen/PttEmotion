@@ -1,0 +1,64 @@
+<div class="lb-pagehead" id="lb-page-trend">
+  <div class="lb-wrap">
+    <p class="lb-cap lb-stamp lb-stamp-m"><a href="./#lb-report-times" data-draw="stamp" data-source="status">—</a></p>
+    <h1>畢業文與創作文趨勢</h1>
+    <p class="lb-cap"><a href="sentiment/">推文多空情緒研究：依文章類型拆解留言方向</a></p>
+    <p class="lb-lede">PTT 股票版近 5 個交易日的畢業／虧損文與創作文有幾篇，跟平常、跟過去幾次大跌時比。這頁只看鄉民的情緒走勢，不是進場訊號。</p>
+  </div>
+</div>
+
+<div class="lb-wrap lb-main">
+    <section class="lb-sec" id="lb-trend-now">
+      <h2>現在</h2>
+      <p class="lb-cap lb-trend-cutoff" data-seed="ptt-cutoff">近 5 個交易日的篇數。</p>
+      <div class="lb-trend-now" data-draw="trend-now" data-source="daily">—</div>
+      <p class="lb-cap">文章時間以台灣時間 09:00 為分界：收盤後、晚上和假日的文章算在前一個交易日。最近一天的畢業文要到下一個交易日 09:00 推文收齊後才定案。</p>
+    </section>
+
+    <section class="lb-sec" id="lb-trend">
+      <h2>篇數走勢</h2>
+      <div class="lb-bar">
+        <select id="lb-trend-range" aria-label="期間">
+          <option value="6m">近 6 個月</option>
+          <option value="1y" selected>近 1 年</option>
+          <option value="3y">近 3 年</option>
+          <option value="5y">近 5 年</option>
+          <option value="10y">近 10 年</option>
+          <option value="all">2015 年至今</option>
+          <option value="custom" disabled hidden>自訂期間</option>
+        </select>
+        <button type="button" class="lb-btn" id="lb-trend-zreset" hidden>重設範圍</button>
+        <p class="lb-cap lb-trend-range-label" id="lb-trend-date-range" role="status"></p>
+      </div>
+      <div class="lb-legend">
+        <span><i class="lb-trend-key lb-trend-key--loss" aria-hidden="true"></i>畢業／虧損文</span>
+        <span><i class="lb-trend-key lb-trend-key--dash" aria-hidden="true"></i>2 篇</span>
+        <span id="lb-trend-legacy" hidden><i class="lb-trend-key lb-trend-key--ref" aria-hidden="true"></i>2019/3 以前的畢業文（只當參考）</span>
+        <span><i class="lb-trend-key lb-trend-key--creative" aria-hidden="true"></i>創作文</span>
+        <span><i class="lb-trend-key lb-trend-key--band" aria-hidden="true"></i>創作文的平常範圍</span>
+        <span><i class="lb-drop-key" aria-hidden="true"></i>大跌段</span>
+      </div>
+      <div class="lb-chart-flow">
+        <div class="lb-chart dash-skeleton" id="lb-trend-chart" role="group" aria-label="篇數走勢交易日" data-draw="trend-chart" data-source="daily events history" aria-describedby="lb-trend-hint"></div>
+        <div class="lb-chart-selection lb-trend-selection" id="lb-trend-selection">
+          <p class="lb-cap lb-chart-hint" id="lb-trend-hint">點圖選日期。<span class="lb-hint-touch">雙指縮放，左右拖動。</span><span class="lb-hint-mouse">拖曳可放大。</span><span class="lb-sr">用左右方向鍵選日期，按 Enter 看這 5 日文章。</span></p>
+          <div class="lb-trend-reading" role="status" hidden></div>
+          <a class="lb-btn" hidden>看這 5 日文章</a>
+        </div>
+      </div>
+      <details class="lb-more">
+        <summary>圖表說明</summary>
+        <p>橫軸每個交易日等距排列，略過週末與休市日。</p>
+        <p>上方是加權指數（對數刻度），灰色區塊是大跌段：加權比 60 日高點跌 10% 以上的每一次，從高點畫到最低收盤，最低點旁標這段的跌幅，跟首頁走勢圖相同。中間是畢業／虧損文、下方是創作文，都是近 5 個交易日的篇數。畢業／虧損文是鄉民自己做多、真的賠錢賣出的心得文，由 AI 讀內文和推文判斷（規則見<a href="method/#lb-def-ptt">方法與來源</a>）；虛線是 2 篇，也是畢業文燈號與<span class="lb-nobr">雙重確認的門檻。</span></p>
+        <p>創作文是〔創作〕分類裡的創作作品（由 AI 讀內文判斷，工具、廣告、評論不算）。這個分類 2020 年 3 月 19 日才出現第一篇，之前不畫。灰色帶是平常範圍：過去 250 個交易日（約一年）的 5 日篇數，去掉最少和最多的各一成，中間八成落在這裡。高出灰色帶，就是過去一年只有一成的日子這麼多，也就是創作文熱度 90 以上（雙重確認的創作文條件）。平常範圍要先累積 250 個交易日，2021 年 3 月 29 日起才有。</p>
+        <p>PTT 股票版有文章數上限，2019 年 2 月以前的一般文章已被自動刪除，本站的 PTT 資料裡只有 1 篇 2017 年的畢業文。2015 年到 2019 年 2 月的畢業／虧損文另外收錄〔心得〕原文，由 AI 照同樣的規則判斷，跟那 1 篇一起畫成灰色線；點灰色線上的日子，可以看那 5 日的文章。這段只當參考，不算進溫度、訊號與回測；收錄可能不完整，來源與比對結果見<a href="method/#lb-def-backup">方法與來源</a>。</p>
+      </details>
+    </section>
+
+    <section class="lb-sec" id="lb-trend-waves">
+      <h2>跟過去幾次比</h2>
+      <p class="lb-cap">點日期在篇數走勢上查看那一天。</p>
+      <div data-draw="trend-waves" data-source="daily history">—</div>
+      <p class="lb-cap">「加權距高點」是那天加權指數比前 60 個交易日的最高收盤低多少。創作文的高峰相隔 20 個交易日以上才算另一次；畢業文達 2 篇的日子相隔 20 個交易日以內算同一波，列出那一波篇數最多的一天。這是為了比較高峰，跟回測頁的事件算法不同（事件記在亮燈那天，熄燈後再亮、距上一個事件滿 10 個交易日才另記一筆），所以次數和日期跟事件明細對不上是正常的。2020 年 7 月的創作文是〔創作〕分類剛出現的時候，還沒有一年的資料可以比。2019 年 3 月以前的畢業文收錄不完整，長條畫成灰色，<span class="lb-nobr">只當參考。</span></p>
+    </section>
+</div>

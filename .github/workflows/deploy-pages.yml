@@ -1,0 +1,67 @@
+name: 部署 PttEmotion 靜態快照
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pttemotion-pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    env:
+      SITE_URL: https://hikaruhen.github.io/PttEmotion/
+      GA_MEASUREMENT_ID: ''
+      GOATCOUNTER: ''
+      GOOGLE_SITE_VERIFICATION: ''
+      TZ: Asia/Taipei
+      NODE_OPTIONS: --experimental-strip-types
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.13'
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci --include=dev
+      - name: 驗證推文研究計算
+        run: python3 -I scripts/test_push_sentiment.py
+      - name: 還原版本化資料快照並建置
+        run: |
+          mkdir -p dashboard/data
+          cp snapshots/2026-12-07/*.json dashboard/data/
+          python3 -I scripts/build_site.py dashboard site
+      - name: 產生分享圖卡
+        run: |
+          CHROME=$(command -v google-chrome || command -v google-chrome-stable || command -v chromium)
+          python3 -I -m http.server 8765 --bind 127.0.0.1 --directory site &
+          SERVER_PID=$!
+          trap 'kill "$SERVER_PID"' EXIT
+          for i in $(seq 1 20); do
+            if curl -fsS http://127.0.0.1:8765/card.html > /dev/null; then break; fi
+            sleep 1
+          done
+          "$CHROME" --headless=new --disable-gpu --no-sandbox --hide-scrollbars --force-device-scale-factor=1 \
+            --window-size=1200,630 --virtual-time-budget=20000 --screenshot="$PWD/site/og/today.png" \
+            http://127.0.0.1:8765/card.html
+          test -s site/og/today.png
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+      - id: deployment
+        uses: actions/deploy-pages@v5

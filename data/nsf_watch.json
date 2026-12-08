@@ -1,0 +1,43 @@
+{
+ "since": "2026-12-01 09:30",
+ "active": true,
+ "baseline": true,
+ "mof": [
+  {
+   "id": "29c7a0345dac4dfbb0094164d0e9888d",
+   "date": "2025-04-08",
+   "title": "國安基金決定啟動安定市場任務，維護臺股穩定",
+   "url": "https://www.mof.gov.tw/singlehtml/383?cntId=29c7a0345dac4dfbb0094164d0e9888d",
+   "kind": "entry"
+  },
+  {
+   "id": "3d0b3409757d4510a6d0463aeaa60301",
+   "date": "2026-01-12",
+   "title": "國家金融安定基金停止執行安定市場任務",
+   "url": "https://www.mof.gov.tw/singlehtml/383?cntId=3d0b3409757d4510a6d0463aeaa60301",
+   "kind": "exit"
+  },
+  {
+   "id": "9f3f6bab54e44038b427386b8acc63fa",
+   "date": "2026-11-06",
+   "title": "國安基金決定啟動安定市場任務，維護臺股穩定",
+   "url": "https://www.mof.gov.tw/singlehtml/383?cntId=9f3f6bab54e44038b427386b8acc63fa",
+   "kind": "entry"
+  }
+ ],
+ "events": [],
+ "health": {},
+ "mof_ok": "2026-12-07 15:00",
+ "mof_seen": [
+  "031c4af63186416eb02dd10fad5d90dd",
+  "09ea62eab8ff4baf8062d399b35f4ee8",
+  "29c7a0345dac4dfbb0094164d0e9888d",
+  "2cc7cf69bcbc4263b2d060489fc09648",
+  "3d0b3409757d4510a6d0463aeaa60301",
+  "58e0f52932a1438ea831a664a433f724",
+  "9f3f6bab54e44038b427386b8acc63fa",
+  "bb317a9b09ac41949c979959188c4e7b",
+  "ccafecdb483d42fba1c1ad0bc83a3fdd",
+  "e82813957acb457fa7394fa3ef88940d"
+ ]
+}

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 12 12">
+  <!-- 偏空警示：黃藍對切（左上黃、右下藍），不是純黃色 -->
+  <style>
+    .blue { fill: #2456ad; } .amber { fill: #d99511; }
+    @media (prefers-color-scheme: dark) { .blue { fill: #5d8ff0; } .amber { fill: #f0b43c; } }
+  </style>
+  <defs><clipPath id="lamp"><circle cx="6" cy="6" r="6"/></clipPath></defs>
+  <g clip-path="url(#lamp)">
+    <rect class="blue" width="12" height="12"/>
+    <polygon class="amber" points="0,0 12,0 0,12"/>
+  </g>
+</svg>

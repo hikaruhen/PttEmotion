@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="16" viewBox="0 0 100 16">
+  <!-- 網站頁首的五燈標記（國發會景氣對策信號的配色）：藍、黃藍對切、綠、黃紅、紅。顏色同 DESIGN.md，深色模式燈色變亮 -->
+  <style>
+    .blue { fill: #2456ad; } .amber { fill: #d99511; } .green { fill: #2c9152; } .yr { fill: #e0731f; } .red { fill: #cc3328; }
+    @media (prefers-color-scheme: dark) {
+      .blue { fill: #5d8ff0; } .amber { fill: #f0b43c; } .green { fill: #4cc27c; } .yr { fill: #ff9a4d; } .red { fill: #ff6457; }
+    }
+  </style>
+  <defs><clipPath id="split"><circle cx="29" cy="8" r="8"/></clipPath></defs>
+  <circle class="blue" cx="8" cy="8" r="8"/>
+  <g clip-path="url(#split)">
+    <rect class="blue" x="21" y="0" width="16" height="16"/>
+    <polygon class="amber" points="21,0 37,0 21,16"/>
+  </g>
+  <circle class="green" cx="50" cy="8" r="8"/>
+  <circle class="yr" cx="71" cy="8" r="8"/>
+  <circle class="red" cx="92" cy="8" r="8"/>
+</svg>

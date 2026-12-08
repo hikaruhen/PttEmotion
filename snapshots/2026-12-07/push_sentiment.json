@@ -1,0 +1,63 @@
+{
+  "version": "push-direction-v1",
+  "generated_at": "2026-12-07T18:41:01.984096+08:00",
+  "weights": {
+    "盤中閒聊": 3,
+    "盤後閒聊": 3,
+    "其他市場閒聊": 2,
+    "心得": 2,
+    "標的": 2,
+    "新聞": 1,
+    "情報": 1,
+    "請益": 1
+  },
+  "coverage": {
+    "posts_by_status": {
+      "ok": 80,
+      "pending": 2325
+    },
+    "pushes_by_time_status": {
+      "invalid": 297,
+      "ok": 12931
+    },
+    "listed_posts": 2405,
+    "min_post_ts": 1793951182,
+    "max_post_ts": 1796639313,
+    "pages": 121,
+    "deleted_list_rows": 9,
+    "traversal_complete": false,
+    "requested_range": [
+      "2019-03-01",
+      "2026-12-07"
+    ],
+    "note": "現時可讀資料；刪除內容不可復原，列表刪除列未必能還原日期。日曆末日不猜測截止時間。"
+  },
+  "daily": [
+    {
+      "date": "2026-12-04",
+      "weighted": null,
+      "equal": null,
+      "categories": [],
+      "units": 3035,
+      "accounts": 1780,
+      "articles": 30,
+      "unknown_rate": 0.0,
+      "missing_rate": 1.0,
+      "top_account_share": 0.003953871499176277,
+      "targets": {},
+      "classification_complete": false
+    }
+  ],
+  "models": [],
+  "validation": {
+    "passed": false,
+    "research_ready": false,
+    "units_synchronized": true
+  },
+  "research": {
+    "split_date": null,
+    "rows": [],
+    "note": "資料遍歷、分類或模型門檻未完成，不產生歷史績效。"
+  },
+  "examples": []
+}

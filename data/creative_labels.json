@@ -1,0 +1,957 @@
+{
+"M.1669599773.A.C03": {
+"confidence": 0.95,
+"counts": false,
+"hints": {
+"hosts": [
+"cmy.tw",
+"imgur.com",
+"www.youtube.com"
+],
+"img": 2,
+"own_len": 1578
+},
+"id": "M.1669599773.A.C03",
+"kind": "ad",
+"labeled_at": "2026-12-07 17:30",
+"market": true,
+"model": "qwen/qwen3.8-27b",
+"prompt_version": "creative-v2",
+"reason": "推廣口袋台股APP並抽獎，屬產品宣傳。",
+"status": "ok",
+"title": "[創作]口袋台股APP 提供意見並留言抽LINE POINTS",
+"tokens": 1478,
+"ts": 1669599773
+},
+"M.1673278895.A.5AE": {
+"confidence": 1.0,
+"counts": false,
+"hints": {
+"hosts": [
+"jba1989.medium.com",
+"xn--yet293gkln.site"
+],
+"img": 0,
+"own_len": 542
+},
+"id": "M.1673278895.A.5AE",
+"kind": "tool",
+"labeled_at": "2026-12-07 17:30",
+"market": true,
+"model": "qwen/qwen3.8-27b",
+"prompt_version": "creative-v2",
+"reason": "分享自製的股票策略驗證網站工具",
+"status": "ok",
+"title": "[創作] 股票策略驗證網站-小韭菜",
+"tokens": 1052,
+"ts": 1673278895
+},
+"M.1681097001.A.3A8": {
+"confidence": 1.0,
+"counts": false,
+"hints": {
+"hosts": [
+"chipk.page.link",
+"i.imgur.com"
+],
+"img": 8,
+"own_len": 1305
+},
+"id": "M.1681097001.A.3A8",
+"kind": "ad",
+"labeled_at": "2026-12-07 17:30",
+"market": true,
+"model": "qwen/qwen3.8-27b",
+"prompt_version": "creative-v2",
+"reason": "行銷團隊發文推廣APP，贈送權限並抽獎，屬廣告宣傳。",
+"status": "ok",
+"title": "[創作] 籌碼K線APP Q1季度使用回顧 送權限",
+"tokens": 1470,
+"ts": 1681097001
+},
+"M.1689263471.A.525": {
+"confidence": 1.0,
+"counts": false,
+"hints": {
+"hosts": [
+"i.imgur.com",
+"imgur.com",
+"www.stockwarden.com"
+],
+"img": 8,
+"own_len": 1058
+},
+"id": "M.1689263471.A.525",
+"kind": "ad",
+"labeled_at": "2026-12-07 17:00",
+"market": true,
+"model": "qwen/qwen3.8-27b",
+"prompt_version": "creative-v2",
+"reason": "APP開發團隊推廣產品，送體驗序號，屬廣告。",
+"status": "ok",
+"title": "[創作] 處置王 - 功能介紹 (不限額快閃回饋)",
+"tokens": 1380,
+"ts": 1689263471
+},
+"M.1692383983.A.3B5": {
+"confidence": 0.95,
+"counts": false,
+"hints": {
+"hosts": [
+"is.gd",
+"upload.cc",
+"youtu.be"
+],
+"img": 2,
+"own_len": 2239
+},
+"id": "M.1692383983.A.3B5",
+"kind": "other",
+"labeled_at": "2026-12-07 17:00",
+"market": true,
+"model": "qwen/qwen3.8-27b",
+"prompt_version": "creative-v2",
+"reason": "內容為歌詞翻譯與賞析，非原創作品，屬評論分析。",
+"status": "ok",
+"title": "[創作] 滾動的篩子 歌曲賞析",
+"tokens": 1350,
+"ts": 1692383983
+},
+"M.1692951009.A.42E": {
+"confidence": 1.0,
+"counts": false,
+"hints": {
+"hosts": [
+"apps.apple.com",
+"i.imgur.com",
+"reurl.cc"
+],
+"img": 10,
+"own_len": 720
+},
+"id": "M.1692951009.A.42E",
+"kind": "tool",
+"labeled_at": "2026-12-07 17:00",
+"market": true,
+"model": "qwen/qwen3.8-27b",
+"prompt_version": "creative-v2",
+"reason": "開發者分享自製選股App新功能及下載連結",
+"status": "ok",
+"title": "[創作] 三竹智選股 選股app",
+"tokens": 1088,
+"ts": 1692951009
+},
+"M.1703492944.A.EE1": {
+"confidence": 1.0,
+"counts": false,
+"hints": {
+"hosts": [
+"i.imgur.com",
+"www.istock.tw",
+"www.youtube.com"
+],
+"img": 12,
+"own_len": 2225
+},
+"id": "M.1703492944.A.EE1",
+"kind": "tool",
+"labeled_at": "2026-12-07 16:30",
+"market": true,
+"model": "qwen/qwen3.8-27b",
+"prompt_version": "creative-v2",
+"reason": "作者分享自己開發的股票資訊整合網站，屬工具分享。",
+"status": "ok",
+"title": "[創作]免費的股票、可轉債資訊整合型網站(代PO)",
+"tokens": 1359,
+"ts": 1703492944
+},
+"M.1710763397.A.8E2": {
+"confidence": 1.0,
+"counts": true,
+"hints": {
+"hosts": [
+"www.youtube.com"
+],
+"img": 0,
+"own_len": 497
+},
+"id": "M.1710763397.A.8E2",
+"kind": "work",
+"labeled_at": "2026-12-07 16:30",
+"market": true,
+"model": "qwen/qwen3.8-27b",
+"prompt_version": "creative-v2",
+"reason": "自創歌詞，內容涉及台積、當沖等股市話題。",
+"status": "ok",
+"title": "[創作] 不如(韭菜之歌)",
+"tokens": 1022,
+"ts": 1710763397
+},
+"M.1717742201.A.DCE": {
+"confidence": 0.95,
+"counts": false,
+"hints": {
+"hosts": [
+"www.istock.tw"
+],
+"img": 0,
+"own_len": 1164
+},
+"id": "M.1717742201.A.DCE",
+"kind": "tool",
+"labeled_at": "2026-12-07 16:30",
+"market": true,
+"model": "qwen/qwen3.8-27b",
+"prompt_version": "creative-v2",
+"reason": "介紹自製台股覆盤網站功能及連結",
+"status": "ok",
+"title": "[創作]免費的台股時光機網站，覆盤檢討好用(代PO",
+"tokens": 1462,
+"ts": 1717742201
+},
+"M.1717775622.A.D8F": {
+"confidence": 1.0,
+"counts": false,
+"hints": {
+"hosts": [
+"www.facebook.com",
+"www.kadokado.com.tw"
+],
+"img": 0,
+"own_len": 375
+},
+"id": "M.1717775622.A.D8F",
+"kind": "ad",
+"labeled_at": "2026-12-07 16:00",
+"market": true,
+"model": "qwen/qwen3.8-27b",
+"prompt_version": "creative-v2",
+"reason": "作者明確表示是來宣傳自己的金融小說，並附上購買連結與書評。",
+"status": "ok",
+"title": "[創作] 金融投資小說",
+"tokens": 952,
+"ts": 1717775622
+},
+"M.1722584525.A.657": {
+"confidence": 1.0,
+"counts": true,
+"hints": {
+"hosts": [
+"imgur.com",
+"www.youtube.com"
+],
+"img": 1,
+"own_len": 261
+},
+"id": "M.1722584525.A.657",
+"kind": "work",
+"labeled_at": "2026-12-07 16:00",
+"market": true,
+"model": "qwen/qwen3.8-27b",
+"prompt_version": "creative-v2",
+"reason": "作者原創歌詞，內容諷刺股市下跌與投資人處境。",
+"status": "ok",
+"title": "[創作] 一千點以後",
+"tokens": 857,
+"ts": 1722584525
+},
+"M.1724402823.A.416": {
+"confidence": 0.95,
+"counts": true,
+"hints": {
+"hosts": [
+"youtu.be"
+],
+"img": 0,
+"own_len": 187
+},
+"id": "M.1724402823.A.416",
+"kind": "work",
+"labeled_at": "2026-12-07 16:00",
+"market": true,
+"model": "qwen/qwen3.8-27b",
+"prompt_version": "creative-v2",
+"reason": "標題標註創作，內文為諷刺股市的對話劇本。",
+"status": "ok",
+"title": "[創作] 辜惑仔4 戰吳不勝",
+"tokens": 843,
+"ts": 1724402823
+},
+"M.1726365499.A.C12": {
+"confidence": 1.0,
+"counts": true,
+"hints": {
+"hosts": [
+"imgur.com",
+"youtu.be"
+],
+"img": 1,
+"own_len": 323
+},
+"id": "M.1726365499.A.C12",
+"kind": "work",
+"labeled_at": "2026-12-07 16:00",
+"market": true,
+"model": "qwen/qwen3.8-27b",
+"prompt_version": "creative-v2",
+"reason": "作者原創歌詞，內容涉及股市與投資心情。",
+"status": "ok",
+"title": "[創作] 股板影響我心田",
+"tokens": 919,
+"ts": 1726365499
+},
+"M.1729675549.A.D63": {
+"confidence": 1.0,
+"counts": true,
+"hints": {
+"hosts": [
+"youtu.be"
+],
+"img": 0,
+"own_len": 185
+},
+"id": "M.1729675549.A.D63",
+"kind": "work",
+"labeled_at": "2026-12-07 15:30",
+"market": true,
+"model": "qwen/qwen3.8-27b",
+"prompt_version": "creative-v2",
+"reason": "改編兒歌歌詞諷刺美債市場，屬創作作品。",
+"status": "ok",
+"title": "[創作]泥娃娃",
+"tokens": 844,
+"ts": 1729675549
+},
+"M.1731452922.A.87D": {
+"confidence": 1.0,
+"counts": true,
+"hints": {
+"hosts": [
+"i.imgur.com",
+"youtu.be"
+],
+"img": 1,
+"own_len": 311
+},
+"id": "M.1731452922.A.87D",
+"kind": "work",
+"labeled_at": "2026-12-07 15:30",
+"market": true,
+"model": "qwen/qwen3.8-27b",
+"prompt_version": "creative-v2",
+"reason": "自創歌詞改編，內容涉及債券投資與市場波動。",
+"status": "ok",
+"title": "[創作] 梭了債券（說了再見）",
+"tokens": 925,
+"ts": 1731452922
+},
+"M.1733876865.A.14C": {
+"confidence": 0.95,
+"counts": false,
+"hints": {
+"hosts": [
+"www.youtube.com"
+],
+"img": 0,
+"own_len": 268
+},
+"id": "M.1733876865.A.14C",
+"kind": "other",
+"labeled_at": "2026-12-07 15:30",
+"market": true,
+"model": "qwen/qwen3.8-27b",
+"prompt_version": "creative-v2",
+"reason": "內容為選股實測結果紀錄與心得分享，屬分析類。",
+"status": "ok",
+"title": "[創作] 投資良率實測 X 股票落點分析結果分享",
+"tokens": 867,
+"ts": 1733876865
+},
+"M.1734009145.A.A2C": {
+"confidence": 0.95,
+"counts": true,
+"hints": {
+"hosts": [
+"www.youtube.com"
+],
+"img": 0,
+"own_len": 316
+},
+"id": "M.1734009145.A.A2C",
+"kind": "work",
+"labeled_at": "2026-12-07 15:30",
+"market": true,
+"model": "qwen/qwen3.8-27b",
+"prompt_version": "creative-v2",
+"reason": "改編歌詞諷刺股市出貨，屬創作作品",
+"status": "ok",
+"title": "[創作]快樂出貨日 (快樂鳥日子)",
+"tokens": 965,
+"ts": 1734009145
+},
+"M.1734964834.A.65E": {
+"confidence": 1.0,
+"counts": true,
+"hints": {
+"hosts": [
+"www.youtube.com"
+],
+"img": 0,
+"own_len": 918
+},
+"id": "M.1734964834.A.65E",
+"kind": "work",
+"labeled_at": "2026-12-07 15:00",
+"market": true,
+"model": "qwen/qwen3.8-27b",
+"prompt_version": "creative-v2",
+"reason": "自創歌詞改編，內容涉及股市與債券投資。",
+"status": "ok",
+"title": "[創作] 愛的主打歌",
+"tokens": 1244,
+"ts": 1734964834
+},
+"M.1738061922.A.0C3": {
+"confidence": 0.95,
+"counts": true,
+"hints": {
+"hosts": [
+"youtu.be"
+],
+"img": 0,
+"own_len": 175
+},
+"id": "M.1738061922.A.0C3",
+"kind": "work",
+"labeled_at": "2026-12-07 15:00",
+"market": false,
+"model": "qwen/qwen3.8-27b",
+"prompt_version": "creative-v2",
+"reason": "標題標註創作，內文為自創歌詞及影片連結，內容與股市無關。",
+"status": "ok",
+"title": "[創作] 福莉蘿 (福利熊)",
+"tokens": 834,
+"ts": 1738061922
+},
+"M.1740408048.A.B3D": {
+"confidence": 1.0,
+"counts": false,
+"hints": {
+"hosts": [
+"tinyurl.com",
+"www.facebook.com"
+],
+"img": 0,
+"own_len": 889
+},
+"id": "M.1740408048.A.B3D",
+"kind": "tool",
+"labeled_at": "2026-12-07 15:00",
+"market": true,
+"model": "qwen/qwen3.8-27b",
+"prompt_version": "creative-v2",
+"reason": "分享自製股票記帳程式更新及下載連結",
+"status": "ok",
+"title": "[創作]股票記帳程式 Ver2",
+"tokens": 1220,
+"ts": 1740408048
+},
+"M.1742645915.A.0E5": {
+"confidence": 0.95,
+"counts": false,
+"hints": {
+"hosts": [
+"gist.github.com",
+"i.imgur.com",
+"mega.nz",
+"youtu.be"
+],
+"img": 5,
+"own_len": 1429
+},
+"id": "M.1742645915.A.0E5",
+"kind": "other",
+"labeled_at": "2026-12-07 15:00",
+"market": true,
+"model": "qwen/qwen3.8-27b",
+"prompt_version": "creative-v2",
+"reason": "內容為驗證股版傳說的數據分析與心理學解釋，屬分析類文章。",
+"status": "ok",
+"title": "[創作] 股版傳說驗證 - 文章爆大量",
+"tokens": 1321,
+"ts": 1742645915
+},
+"M.1743783568.A.231": {
+"confidence": 0.95,
+"counts": true,
+"hints": {
+"hosts": [],
+"img": 0,
+"own_len": 450
+},
+"id": "M.1743783568.A.231",
+"kind": "work",
+"labeled_at": "2026-12-07 14:30",
+"market": true,
+"model": "qwen/qwen3.8-27b",
+"prompt_version": "creative-v2",
+"reason": "以諷刺短文形式抒發對台股及關稅政策的情緒，屬創作。",
+"status": "ok",
+"title": "[創作] 台股劍魔",
+"tokens": 1034,
+"ts": 1743783568
+},
+"M.1743938563.A.84B": {
+"confidence": 0.95,
+"counts": true,
+"hints": {
+"hosts": [],
+"img": 0,
+"own_len": 102
+},
+"id": "M.1743938563.A.84B",
+"kind": "work",
+"labeled_at": "2026-12-07 14:30",
+"market": true,
+"model": "qwen/qwen3.8-27b",
+"prompt_version": "creative-v2",
+"reason": "以對話劇本形式諷刺關稅政策，屬創作。",
+"status": "ok",
+"title": "[創作] 降這麼多關稅送給誰?",
+"tokens": 787,
+"ts": 1743938563
+},
+"M.1744640392.A.ADA": {
+"confidence": 0.95,
+"counts": false,
+"hints": {
+"hosts": [
+"mi000731.github.io"
+],
+"img": 0,
+"own_len": 143
+},
+"id": "M.1744640392.A.ADA",
+"kind": "tool",
+"labeled_at": "2026-12-07 14:30",
+"market": true,
+"model": "qwen/qwen3.8-27b",
+"prompt_version": "creative-v2",
+"reason": "分享自己用AI做的股票模擬網頁遊戲工具",
+"status": "ok",
+"title": "[創作] 模擬股票小遊戲",
+"tokens": 791,
+"ts": 1744640392
+},
+"M.1744996811.A.107": {
+"confidence": 0.95,
+"counts": true,
+"hints": {
+"hosts": [
+"imgur.com",
+"youtu.be"
+],
+"img": 1,
+"own_len": 625
+},
+"id": "M.1744996811.A.107",
+"kind": "work",
+"labeled_at": "2026-12-07 14:30",
+"market": true,
+"model": "qwen/qwen3.8-27b",
+"prompt_version": "creative-v2",
+"reason": "改編歌詞諷刺川普關稅與海權，屬創作且涉及經貿政策。",
+"status": "ok",
+"title": "[創作] 海王志 （青花瓷）",
+"tokens": 1200,
+"ts": 1744996811
+},
+"M.1745322635.A.6E4": {
+"confidence": 1.0,
+"counts": true,
+"hints": {
+"hosts": [],
+"img": 0,
+"own_len": 173
+},
+"id": "M.1745322635.A.6E4",
+"kind": "work",
+"labeled_at": "2026-12-07 14:30",
+"market": true,
+"model": "qwen/qwen3.8-27b",
+"prompt_version": "creative-v2",
+"reason": "作者原創的順口溜，內容涉及晶片產業與關稅對股市影響。",
+"status": "ok",
+"title": "[創作] 扶積滅洋",
+"tokens": 858,
+"ts": 1745322635
+},
+"M.1760849856.A.F2B": {
+"confidence": 1.0,
+"counts": false,
+"hints": {
+"hosts": [
+"forms.gle",
+"reurl.cc",
+"www.ptt.cc",
+"youtu.be"
+],
+"img": 0,
+"own_len": 466
+},
+"id": "M.1760849856.A.F2B",
+"kind": "ad",
+"labeled_at": "2026-12-07 14:30",
+"market": true,
+"model": "qwen/qwen3.8-27b",
+"prompt_version": "creative-v2",
+"reason": "推廣模擬交易遊戲平台並舉辦問卷抽獎活動。",
+"status": "ok",
+"title": "[創作] 體驗遊戲練習投資交易，填問卷就可以抽獎",
+"tokens": 989,
+"ts": 1760849856
+},
+"M.1764004679.A.377": {
+"confidence": 0.95,
+"counts": true,
+"hints": {
+"hosts": [
+"i.imgur.com",
+"suno.com"
+],
+"img": 1,
+"own_len": 656
+},
+"id": "M.1764004679.A.377",
+"kind": "work",
+"labeled_at": "2026-12-07 14:30",
+"market": false,
+"model": "qwen/qwen3.8-27b",
+"prompt_version": "creative-v2",
+"reason": "AI 生成音樂及歌詞，屬創作作品，內容與股市無關。",
+"status": "ok",
+"title": "[創作] 少女革命X奧谷聖杯戰爭(AI創作音樂）",
+"tokens": 1077,
+"ts": 1764004679
+},
+"M.1767499645.A.5D3": {
+"confidence": 0.95,
+"counts": false,
+"hints": {
+"hosts": [
+"www.joemarketai.com"
+],
+"img": 0,
+"own_len": 890
+},
+"id": "M.1767499645.A.5D3",
+"kind": "tool",
+"labeled_at": "2026-12-07 14:30",
+"market": true,
+"model": "qwen/qwen3.8-27b",
+"prompt_version": "creative-v2",
+"reason": "作者分享自己開發的股票資訊網站，屬工具分享。",
+"status": "ok",
+"title": "[創作] 韭市集(網站)",
+"tokens": 1270,
+"ts": 1767499645
+},
+"M.1770293478.A.169": {
+"confidence": 1.0,
+"counts": false,
+"hints": {
+"hosts": [
+"https://attnup.com"
+],
+"img": 0,
+"own_len": 436
+},
+"id": "M.1770293478.A.169",
+"kind": "tool",
+"labeled_at": "2026-12-07 14:30",
+"market": true,
+"model": "qwen/qwen3.8-27b",
+"prompt_version": "creative-v2",
+"reason": "作者分享自己開發的股票注意處置預測網站工具。",
+"status": "ok",
+"title": "[創作] 全AI撰寫的注意、處置預測網站",
+"tokens": 985,
+"ts": 1770293478
+},
+"M.1772372344.A.843": {
+"confidence": 1.0,
+"counts": false,
+"hints": {
+"hosts": [
+"https://asset-dashboard-blond.vercel.app"
+],
+"img": 0,
+"own_len": 504
+},
+"id": "M.1772372344.A.843",
+"kind": "tool",
+"labeled_at": "2026-12-07 14:01",
+"market": true,
+"model": "qwen/qwen3.8-27b",
+"prompt_version": "creative-v2",
+"reason": "作者分享自己開發的股票記帳與資產分析網頁工具。",
+"status": "ok",
+"title": "[創作] 我弄了股票記帳 App",
+"tokens": 1029,
+"ts": 1772372344
+},
+"M.1773845137.A.529": {
+"confidence": 1.0,
+"counts": false,
+"hints": {
+"hosts": [
+"https://attstock.tw"
+],
+"img": 0,
+"own_len": 494
+},
+"id": "M.1773845137.A.529",
+"kind": "tool",
+"labeled_at": "2026-12-07 14:00",
+"market": true,
+"model": "qwen/qwen3.8-27b",
+"prompt_version": "creative-v2",
+"reason": "作者分享自己開發的處置預測網站工具",
+"status": "ok",
+"title": "[創作] 處置大師",
+"tokens": 1027,
+"ts": 1773845137
+},
+"M.1775029407.A.649": {
+"confidence": 0.95,
+"counts": true,
+"hints": {
+"hosts": [
+"i.imgur.com",
+"i.urusai.cc"
+],
+"img": 2,
+"own_len": 232
+},
+"id": "M.1775029407.A.649",
+"kind": "work",
+"labeled_at": "2026-12-07 14:00",
+"market": false,
+"model": "qwen/qwen3.8-27b",
+"prompt_version": "creative-v2",
+"reason": "以對話體諷刺國際局勢，屬創作短文，未直接涉及股市。",
+"status": "ok",
+"title": "[創作] 這是一場不公平的戰爭啊",
+"tokens": 867,
+"ts": 1775029407
+},
+"M.1780470116.A.663": {
+"confidence": 1.0,
+"counts": false,
+"hints": {
+"hosts": [
+"i.urusai.cc",
+"luciffar-ods.streamlit.app",
+"luciffar.streamlit.app"
+],
+"img": 3,
+"own_len": 635
+},
+"id": "M.1780470116.A.663",
+"kind": "tool",
+"labeled_at": "2026-12-07 14:00",
+"market": true,
+"model": "qwen/qwen3.8-27b",
+"prompt_version": "creative-v2",
+"reason": "分享自製的國泰樹精靈CSV轉ODS線上工具",
+"status": "ok",
+"title": "[創作] 國泰樹精靈自動批次轉檔CSV轉ODS線上服務",
+"tokens": 1122,
+"ts": 1780470116
+},
+"M.1782656336.A.E14": {
+"confidence": 1.0,
+"counts": false,
+"hints": {
+"hosts": [
+"github.com",
+"i.meee.com.tw",
+"reurl.cc"
+],
+"img": 2,
+"own_len": 516
+},
+"id": "M.1782656336.A.E14",
+"kind": "tool",
+"labeled_at": "2026-12-07 14:00",
+"market": true,
+"model": "qwen/qwen3.8-27b",
+"prompt_version": "creative-v2",
+"reason": "分享自製的看股票 Chrome 擴充功能，屬工具類。",
+"status": "ok",
+"title": "[創作] 寫了一個上班低調看股票的Chrome擴充功能",
+"tokens": 1018,
+"ts": 1782656336
+},
+"M.1784963030.A.73F": {
+"confidence": 1.0,
+"counts": false,
+"hints": {
+"hosts": [
+"i.mopix.cc",
+"play.google.com",
+"reurl.cc",
+"www.stockintelli.com"
+],
+"img": 5,
+"own_len": 916
+},
+"id": "M.1784963030.A.73F",
+"kind": "tool",
+"labeled_at": "2026-12-07 14:00",
+"market": true,
+"model": "qwen/qwen3.8-27b",
+"prompt_version": "creative-v2",
+"reason": "作者分享自己開發的股票App，屬工具介紹。",
+"status": "ok",
+"title": "[創作]下班做了一個股票App，歡迎開噴",
+"tokens": 1217,
+"ts": 1784963030
+},
+"M.1787033771.A.DF5": {
+"confidence": 1.0,
+"counts": false,
+"hints": {
+"hosts": [
+"apps.apple.com",
+"files.catbox.moe"
+],
+"img": 6,
+"own_len": 984
+},
+"id": "M.1787033771.A.DF5",
+"kind": "tool",
+"labeled_at": "2026-12-07 14:00",
+"market": true,
+"model": "qwen/qwen3.8-27b",
+"prompt_version": "creative-v2",
+"reason": "作者分享自製的台股觀察工具 App 及使用流程。",
+"status": "ok",
+"title": "[創作]用ETF重疊＋法人動向整理台股觀察名單",
+"tokens": 1308,
+"ts": 1787033771
+},
+"M.1794442060.A.4EE": {
+"confidence": 1.0,
+"counts": false,
+"hints": {
+"hosts": [
+"github.com",
+"smallstocks.chroniclecore.com",
+"www.linkedin.com"
+],
+"img": 2,
+"own_len": 1455
+},
+"id": "M.1794442060.A.4EE",
+"kind": "tool",
+"labeled_at": "2026-12-07 14:00",
+"market": true,
+"model": "qwen/qwen3.8-27b",
+"prompt_version": "creative-v2",
+"reason": "作者分享自己開發的台股看盤小工具，屬工具介紹。",
+"status": "ok",
+"title": "[創作] 台股在角落的開源桌面小視窗 SmallStocks",
+"tokens": 1428,
+"ts": 1794442060
+},
+"M.1795419879.A.04F": {
+"confidence": 0.95,
+"counts": false,
+"hints": {
+"hosts": [
+"https://pttopia.com",
+"i.urusai.cc"
+],
+"img": 2,
+"own_len": 588
+},
+"id": "M.1795419879.A.04F",
+"kind": "tool",
+"labeled_at": "2026-12-07 14:00",
+"market": true,
+"model": "qwen/qwen3.8-27b",
+"prompt_version": "creative-v2",
+"reason": "分享自製App功能更新，屬工具介紹",
+"status": "ok",
+"title": "[創作] 盤中盤後閒聊 app",
+"tokens": 1138,
+"ts": 1795419879
+},
+"M.1796622662.A.2AF": {
+"confidence": 1.0,
+"counts": true,
+"hints": {
+"hosts": [
+"www.youtube.com"
+],
+"img": 0,
+"own_len": 225
+},
+"id": "M.1796622662.A.2AF",
+"kind": "work",
+"labeled_at": "2026-12-07 14:00",
+"market": true,
+"model": "qwen/qwen3.8-27b",
+"prompt_version": "creative-v2",
+"reason": "自創歌詞，內容涉及股市操作與心情。",
+"status": "ok",
+"title": "[創作] 一路靠北",
+"tokens": 845,
+"ts": 1796622662
+},
+"M.1796627263.A.2BB": {
+"confidence": 1.0,
+"counts": true,
+"hints": {
+"hosts": [
+"www.youtube.com"
+],
+"img": 0,
+"own_len": 219
+},
+"id": "M.1796627263.A.2BB",
+"kind": "work",
+"labeled_at": "2026-12-07 15:30",
+"market": true,
+"model": "qwen/qwen3.8-27b",
+"prompt_version": "creative-v2",
+"reason": "自創歌詞，內容涉及股市操作與心情。",
+"status": "ok",
+"title": "[創作] 一路靠北",
+"tokens": 845,
+"ts": 1796627263
+},
+"M.1796633120.A.4C7": {
+"confidence": 1.0,
+"counts": false,
+"hints": {
+"hosts": [
+"triekai.github.io"
+],
+"img": 0,
+"own_len": 344
+},
+"id": "M.1796633120.A.4C7",
+"kind": "tool",
+"labeled_at": "2026-12-07 17:00",
+"market": true,
+"model": "qwen/qwen3.8-27b",
+"prompt_version": "creative-v2",
+"reason": "作者分享自己開發的網頁工具，用於分析股板文章與大盤走勢。",
+"status": "ok",
+"title": "[創作] 做了一個網頁看股版的恐慌溫度",
+"tokens": 969,
+"ts": 1796633120
+}
+}

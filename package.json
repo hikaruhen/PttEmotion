@@ -1,0 +1,27 @@
+{
+  "name": "ptt-indicator",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "npm run typecheck && node scripts/build-dashboard.mjs",
+    "build:fragment": "npm run typecheck && node scripts/build-dashboard.mjs --fragment"
+  },
+  "devDependencies": {
+    "@types/d3": "7.4.3",
+    "d3": "7.9.0",
+    "d3-array": "3.2.5",
+    "d3-axis": "3.0.1",
+    "d3-scale": "4.0.3",
+    "d3-selection": "3.0.1",
+    "d3-shape": "3.2.1",
+    "d3-time": "3.1.1",
+    "d3-time-format": "4.1.1",
+    "esbuild": "0.25.12",
+    "typescript": "5.9.3",
+    "valibot": "1.5.0"
+  }
+}

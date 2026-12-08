@@ -1,0 +1,29 @@
+<div class="lb-pagehead" id="lb-page-posts">
+  <div class="lb-wrap">
+    <p class="lb-cap lb-stamp lb-stamp-m"><a href="./#lb-report-times" data-draw="stamp" data-source="status">—</a></p>
+    <h1>PTT 文章</h1>
+    <p class="lb-lede">鄉民恐慌溫度計入的創作文與畢業／虧損文，以及過熱訊號用的過熱文。可以看最新的文章，或某一次亮燈時的文章。</p>
+  </div>
+</div>
+
+<div class="lb-wrap lb-main">
+    <section class="lb-sec" id="lb-posts">
+      <h2 tabindex="-1">文章列表</h2>
+      <div class="lb-bar">
+        <select id="lb-psig" aria-label="文章類別">
+          <option value="creative">PTT 創作文</option>
+          <option value="loss">PTT 畢業／虧損文</option>
+          <option value="hot_ptt">PTT 過熱文</option>
+        </select>
+        <select data-draw="pevent" aria-label="文章期間" data-source="posts"></select>
+      </div>
+      <p class="lb-cap" data-draw="post-origin" hidden></p>
+      <p class="lb-cap" data-draw="post-window" data-source="posts" role="status" hidden></p>
+      <details class="lb-more">
+        <summary>文章怎麼計入</summary>
+        <p>過熱文依標題辨識。畢業／虧損文由 AI 讀內文和推文判斷，創作文由 AI 讀內文判斷（創作作品才算，工具、廣告不算），尚待判定時會標示；畢業文最近一天的判斷要到下一個交易日 09:00 推文收齊後<span class="lb-nobr">才定案。</span></p>
+        <p>文章時間以台灣時間 09:00 為分界。已收錄的文章會等對應的收盤資料更新後再計算。</p>
+      </details>
+      <div data-draw="post-body" data-source="posts"></div>
+    </section>
+</div>

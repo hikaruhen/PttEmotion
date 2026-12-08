@@ -1,0 +1,60 @@
+<style>
+ .ps-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; margin:16px 0; }
+ .ps-grid p { margin:0; border-top:1px solid var(--rule); padding:12px 0; }
+ .ps-grid strong { display:block; font-size:1.5rem; font-variant-numeric:tabular-nums; }
+ .ps-scroll { overflow:auto; max-width:100%; }
+ #ps-chart { width:100%; height:220px; color:var(--ink); }
+ #ps-chart polyline { fill:none; stroke:currentColor; stroke-width:2; }
+ .ps-controls { display:flex; flex-wrap:wrap; gap:12px; align-items:center; margin:12px 0; }
+ .ps-controls select, .ps-controls input, .ps-controls button { font:inherit; max-width:100%; padding:6px; background:var(--panel); color:var(--ink); border:1px solid var(--rule); border-radius:4px; }
+ #ps-review-text { white-space:pre-wrap; overflow-wrap:anywhere; max-height:360px; overflow:auto; }
+ #ps-review-context { white-space:pre-wrap; overflow-wrap:anywhere; }
+ .ps-table { width:100%; border-collapse:collapse; font-variant-numeric:tabular-nums; }
+ .ps-table td,.ps-table th { padding:8px; border-bottom:1px solid var(--rule); text-align:right; white-space:nowrap; }
+ .ps-table td:first-child,.ps-table th:first-child { text-align:left; }
+ @media(max-width:600px) { .ps-grid { grid-template-columns:1fr; gap:0; } }
+</style>
+<div class="lb-pagehead"><div class="lb-wrap">
+ <p class="lb-cap"><a href="trend/">回 PTT 趨勢</a> · PttEmotion 研究副本</p>
+ <h1>推文多空情緒</h1>
+ <p class="lb-lede">先看大家預期漲或跌，再研究情緒與行情的關係。推、噓與箭頭不直接代表多空。</p>
+</div></div>
+<div class="lb-wrap lb-main">
+ <section class="lb-sec"><h2>研究進度與資料覆蓋</h2>
+  <p id="ps-status" role="status">正在讀取研究資料…</p>
+  <div id="ps-coverage" class="ps-grid"></div>
+  <p class="lb-cap">目標期間 2019/03/01–2026/12/07。現時回補不能復原刪文、被移除的推文或當年的文章版本；年份無法判定者不計分。缺資料不等於中性。</p>
+ </section>
+ <section class="lb-sec"><h2>每日情緒與類別貢獻</h2>
+  <div class="ps-controls"><label>加權方式 <select id="ps-scheme"><option value="weighted">固定類別權重</option><option value="equal">類別等權對照</option></select></label>
+   <label>日期 <select id="ps-day" aria-label="選擇研究交易日"></select></label></div>
+  <p id="ps-reading" role="status"></p>
+  <svg id="ps-chart" viewBox="0 0 900 220" role="img" aria-label="多空淨值歷史走勢；下方日期選單提供逐日數值"></svg>
+  <p class="lb-cap">多空淨值＝100 ×（樂觀率－悲觀率），−100 至 +100；不代表上漲機率。分歧＝2 × 樂觀率與悲觀率的較小者。各帳號在同文章、同交易日先合併，再依文章、類別逐層平均。</p>
+  <p class="lb-cap">固定權重：盤中／盤後閒聊各3；其他市場閒聊、心得、標的各2；新聞、情報、請益各1。其餘類別只觀察、不納總分。等權對照將這些有效類別各設為1；權重是研究假設，尚未證明哪類更可靠。</p>
+  <div class="ps-scroll"><table class="ps-table"><thead><tr><th>類別</th><th>權重</th><th>有效文章</th><th>樂觀</th><th>悲觀</th><th>中性</th><th>淨值貢獻</th></tr></thead><tbody id="ps-categories"></tbody></table></div>
+  <p id="ps-quality" class="lb-cap"></p>
+ </section>
+ <section class="lb-sec"><h2>歷史研究</h2>
+  <p id="ps-research-note">尚無通過人工複核與模型評估的歷史結果。</p>
+  <div class="ps-scroll"><table class="ps-table"><thead><tr><th>方式／指數</th><th>期間／情緒</th><th>持有日</th><th>樣本</th><th>平均報酬</th><th>95%區間</th></tr></thead><tbody id="ps-research"></tbody></table></div>
+  <p class="lb-cap">極端情緒使用此前250筆有效觀測的P5／P95，連續極端日合併事件；次一交易日收盤進場。前60%日期供探索，後40%保留驗證，區間採60交易日區塊重抽樣。尚未完整抓取或分類時不展示績效。</p>
+ </section>
+ <section class="lb-sec"><h2>分類案例</h2><div id="ps-examples"></div></section>
+ <section class="lb-sec"><h2>人工複核工作台</h2>
+  <p>載入樣本JSONL後在本機複核，資料不會由此頁送出。400個調整樣本與200個封存樣本分開作業；封存集不可拿來調整提示詞。完成後下載並妥善保留檔案。</p>
+  <div class="ps-controls"><label>樣本檔 <input id="ps-file" type="file" accept=".jsonl"></label>
+   <label>複核者 <input id="ps-reviewer" maxlength="80"></label>
+   <label>樣本組 <select id="ps-split"><option value="development">調整樣本</option><option value="holdout">封存評估</option></select></label></div>
+  <p id="ps-review-position" role="status">尚未載入樣本。</p>
+  <h3 id="ps-review-title"></h3><pre id="ps-review-text"></pre>
+  <details><summary>文章與鄰近推文上下文（現時回溯版本）</summary><div id="ps-review-context"></div></details>
+  <div class="ps-controls"><label>方向 <select id="ps-label"><option value="">尚未分類</option><option value="bullish">樂觀／看多</option><option value="bearish">悲觀／看空</option><option value="neutral">中性</option><option value="mixed">多空混合</option><option value="unknown">無法判斷</option><option value="unrelated">無關</option></select></label>
+   <label>對象 <select id="ps-target"><option value="">尚未分類</option><option value="market">大盤</option><option value="stock">個股</option><option value="sector">產業</option><option value="other">其他市場</option></select></label>
+   <label>備註 <input id="ps-note" maxlength="300"></label>
+   <button id="ps-prev" type="button">上一筆</button><button id="ps-next" type="button">存入暫存並下一筆</button>
+   <button id="ps-download" type="button">下載複核檔</button></div>
+  <p class="lb-cap">本頁不會自動保存到硬碟；離開前請下載。原始帳號只保留於私人研究檔，不放入研究頁摘要。</p>
+ </section>
+</div>
+<script type="module" src="assets/sentiment.js"></script>

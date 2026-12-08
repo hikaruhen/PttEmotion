@@ -1,0 +1,6786 @@
+{
+"meta": {
+"labeler": "Claude Haiku（11 個子代理、同一套標準，每批 75 篇、打散時間順序）；Claude 抽查 22 篇大致合理，邊界案例偏高（例如提問「信貸 all in 可行嗎」判成 3 分）",
+"note": "樂觀候選文的內文判斷；標準見 scripts/overheat_research.py 的 RUBRIC。判斷時只給標題與內文、不給日期。",
+"updated": "2026-11-29"
+},
+"rows": {
+"M.1553515876.A.6B3": {
+"euphoria": 3,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "房貸增貸投金融股，認為報酬穩",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1553610746.A.406": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "加權指數短多，明天最後上車",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1553612884.A.F99": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "道瓊技術面看多，設停損停利",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1554812106.A.57C": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "全押後賣在207, 猶豫是否回補",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1561682897.A.B8F": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "認為台股超強，選舉前很難跌",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1563175572.A.8B1": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "問報酬指數是否歷史新高",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1565330710.A.A31": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "評估Uber是否值得買，無明顯表態",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1566356591.A.47B": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "依黃金比例認為過10546就會直噴",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1567514600.A.3B3": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "持股凹單錯過停利, 請益",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1569427076.A.6DB": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "反諷炒作題材與吹泡泡的手法",
+"rubric": "overheat-v1",
+"sarcasm": true,
+"stance": "bear"
+},
+"M.1569688763.A.24E": {
+"euphoria": 1,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "信貸運用規劃，自稱保守，考慮貸80萬",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1575603253.A.896": {
+"euphoria": 1,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "增貸投資的成本試算，理性提問",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1575874901.A.E19": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "看目標40元，考慮續抱",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1577973340.A.0B8": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "詢問當放款方融資的意願",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1578625189.A.3AE": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "營收創高的純分享",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1579535657.A.DD4": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "詢問創新高的定義",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1580548545.A.3F4": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "問大股東持股減少與狂噴的關係",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1580815928.A.4BC": {
+"euphoria": 0,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "問股票質押借款以避免認賠",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1581066280.A.D01": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "口罩概念股喊買，怕被搶先",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1582165319.A.104": {
+"euphoria": 1,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "有低息貸款，問找穩定標的套利",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1582814564.A.1F1": {
+"euphoria": 3,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "融資攤平原油, 認定獲利50%",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1584010167.A.98A": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "中國A股井噴，看多",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1584094830.A.D2C": {
+"euphoria": 3,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "想信貸全押抄底, 問借貸利率",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1584095010.A.EDC": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "假設美股大漲，問台股是否跟上",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1584242953.A.515": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "認為還會探底，問五千點能否梭哈",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bear"
+},
+"M.1584338331.A.0A9": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "回顧財富自由幻滅，檢討加碼錯誤",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bear"
+},
+"M.1584511987.A.709": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "認為財富自由機率極低",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bear"
+},
+"M.1584585374.A.5BA": {
+"euphoria": 1,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "比較融資與信貸買現貨的風險",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1584586560.A.EE0": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "問有無人信貸槓桿歐印，自己考慮抄底",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1584586909.A.2B2": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "以2%信貸買高殖利率股，想借錢抄底",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1584587019.A.FA7": {
+"euphoria": 1,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "看跌到4000仍想貸款入股市",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bear"
+},
+"M.1584588748.A.738": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "鼓吹貸款買股，認為本益比低很誘人",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1584590693.A.7D0": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "反諷台積電歐印，套牢後慌",
+"rubric": "overheat-v1",
+"sarcasm": true,
+"stance": "bear"
+},
+"M.1584591451.A.4D4": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "看跌，詢問現在做空是否還來得及",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bear"
+},
+"M.1584593652.A.B2D": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "創作反串, 求VIX上車",
+"rubric": "overheat-v1",
+"sarcasm": true,
+"stance": "bull"
+},
+"M.1584602919.A.9AE": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "準備抵押房子貸款抄底，有點抖",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1584605243.A.BBD": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "好奇有人貸款買股票",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1584668268.A.569": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "存股上漲，問多頭開始",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1584694741.A.D46": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "認賠後買VIX，檢討虧損",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bear"
+},
+"M.1584759916.A.2CF": {
+"euphoria": 3,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "想信貸all in 0050攤平，問能貸多少",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1584765693.A.69A": {
+"euphoria": 3,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "全押0050反，預期半年財富自由",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bear"
+},
+"M.1584788917.A.B31": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "歐印忍者故事，諧擬歐印文化",
+"rubric": "overheat-v1",
+"sarcasm": true,
+"stance": "bull"
+},
+"M.1584856224.A.F09": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "轉述親友貸款買股, 自認膽小",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1584971514.A.F1F": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "虧損後想追空反1，求停利方式",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bear"
+},
+"M.1585243600.A.30D": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "認為美股還會噴，最後布局機會",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1585268682.A.891": {
+"euphoria": 3,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "十成資金入市, 宣稱財富自由",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1585276907.A.454": {
+"euphoria": 3,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "嘲諷空軍, 催促全力上車",
+"rubric": "overheat-v1",
+"sarcasm": true,
+"stance": "bull"
+},
+"M.1585307355.A.8CE": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "想借100萬買股，認為無風險",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1586165927.A.B43": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "房貸投資論述，覺得划算",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1586235265.A.8E0": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "疫情下質疑美股為何噴",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bear"
+},
+"M.1586273013.A.2FB": {
+"euphoria": 3,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "梭哈ALL IN，不停損",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1586290428.A.853": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "擔心老爸信貸買股, 求勸阻",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bear"
+},
+"M.1586679659.A.C8C": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "認為大盤該續漲，嗆保守散戶",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1587189722.A.813": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "擔心經濟惡化，猶豫是否進場",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bear"
+},
+"M.1587487986.A.FBE": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "提問身邊財富自由案例，無明顯衝動",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1588824089.A.210": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "提問利空股價為何仍上漲",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1590460345.A.5F7": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "問6743為何井噴，附產業資料",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1590570953.A.8D5": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "問道瓊是否衝3萬點, 語氣看多",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1591509092.A.B2C": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "主張收購賺錢，嘲諷不參加的人",
+"rubric": "overheat-v1",
+"sarcasm": true,
+"stance": "bull"
+},
+"M.1591532066.A.60B": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "問投顧老師認錯的例子",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1591609185.A.C23": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "爆炸噴出，早進場早獲利",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1592821033.A.43F": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "漲停後盤中加碼，認為還會噴",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1593908212.A.161": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "問哪位老師能帶來財富自由",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1594049625.A.130": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "認定中股一定噴、非常安全",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1594091522.A.84E": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "質疑美股創高與次貸歷史",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bear"
+},
+"M.1594176640.A.C4A": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "做空被軋，諷刺亂噴行情",
+"rubric": "overheat-v1",
+"sarcasm": true,
+"stance": "bear"
+},
+"M.1595056078.A.55A": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "列十大利多，看翻倍",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1595274374.A.F1B": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "美股越爛越噴，追加美股部位",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1595285980.A.7C1": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "看空，買反向VIX ETF押大跌",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bear"
+},
+"M.1595574688.A.BC8": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "看多台積電, 目標1000不停損",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1595672190.A.8A5": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "看突破長線200上，抱緊",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1595746841.A.247": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "家人亂買股虧損，抱怨",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bear"
+},
+"M.1595839906.A.83D": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "持股全綠，猶豫是否停損",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bear"
+},
+"M.1596176717.A.484": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "群創買進，停利停損設定",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1596424970.A.BDF": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "美國經濟看多，嘲諷空方",
+"rubric": "overheat-v1",
+"sarcasm": true,
+"stance": "bull"
+},
+"M.1596539584.A.17B": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "看空中國債務，論述偏悲觀",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bear"
+},
+"M.1596758582.A.2F0": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "推論疫情後股市更往上，提問語氣",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1596801233.A.D03": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "問財富自由的金額標準",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1597296407.A.791": {
+"euphoria": 3,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "成交量大應全押, 認定大行情",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1597757274.A.387": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "反諷自己套在可成，檢討被騙",
+"rubric": "overheat-v1",
+"sarcasm": true,
+"stance": "bear"
+},
+"M.1599299554.A.A12": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "分享股票質押借貸操作，鼓勵槓桿",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1600757738.A.9EA": {
+"euphoria": 3,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "喊全力重壓，建議挪房款買股",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1600915964.A.64C": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "提問房價與金融股走勢矛盾",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1601612745.A.B40": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "提問，不想槓桿，無表態",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1602514790.A.DF0": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "看好基本面與技術面，設目標價",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1603767504.A.8A6": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "轉貼專欄，偏風險提醒",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1604753478.A.28E": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "反諷每次崩盤預測，目標一萬五",
+"rubric": "overheat-v1",
+"sarcasm": true,
+"stance": "bull"
+},
+"M.1604932510.A.688": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "道瓊大漲，期待台股跟漲",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1606837875.A.A27": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "ADR狂噴，明天挑戰500",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1607305770.A.F18": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "每天加碼2330，語氣樂在其中",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1607825898.A.3FB": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "信貸150萬買股，預期兩年上漲",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1608140318.A.1C5": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "比特幣新高，質疑資金過剩",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1608563615.A.521": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "當沖數據的疑問",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1608784109.A.3EA": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "認為盤整後會噴出，看好後市",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1609595609.A.AB5": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "比特幣破三萬，期待還會炒高",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1610355437.A.EEB": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "問盤整後噴出如何判斷真假",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1610473671.A.84B": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "持有一張，說不敢買加碼",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1610496406.A.23C": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "黃豆等商品追漲提問",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1610726072.A.ADE": {
+"euphoria": 0,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "想用信貸全押放空十二檔股票",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bear"
+},
+"M.1610866563.A.1FE": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "質疑歐印台積電的新聞",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bear"
+},
+"M.1611026539.A.473": {
+"euphoria": 3,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "主張信貸買台積電，不怕斷頭",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1611033106.A.D04": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "猶豫追TSM ADR，偏好等回檔",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1611116060.A.52B": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "認賠出清，反串建議版友空",
+"rubric": "overheat-v1",
+"sarcasm": true,
+"stance": "bear"
+},
+"M.1611158753.A.B35": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "批評GOOG壟斷與廣告，看法偏負面",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bear"
+},
+"M.1611286201.A.97A": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "提問AMD是否跟著英特爾走強",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1611327502.A.C0F": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "幻想股分割後台股噴兩萬",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1611329048.A.9BF": {
+"euphoria": 3,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "喊現在歐印蔚來，不停損",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1611723717.A.B20": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "疑問：富人為何還投入股市",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1611845607.A.86C": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "嘎空風潮中追進，怕錯過",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1611896026.A.1B1": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "問擔保品貸款條件，無明確加槓桿",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1611927272.A.161": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "討論越爛越噴現象，提問",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1612168782.A.377": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "白銀連漲，問後勢是否看好",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1612242750.A.7DC": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "詢問歐印與分批買的定義",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1612567401.A.E9A": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "OCGN 成本6.8, 等FDA結果",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1612747317.A.4D0": {
+"euphoria": 3,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "信貸大額投資，分批計畫",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1612755732.A.C83": {
+"euphoria": 1,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "信貸定期定額，強調穩健不求暴利",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1612961738.A.CFD": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "炫耀翻倍獲利，長線持有",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1613000820.A.EE6": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "看多冠星KY, 目標300",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1613581188.A.A1F": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "喊買OPEN，預估財報前漲到60",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1613655196.A.9CC": {
+"euphoria": 3,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "隔天梭哈晉泰，全押",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1613664680.A.CF7": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "讀書心得，介紹短線投資書",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1614305810.A.AE6": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "擔心股市泡沫，質疑經濟與股價背離",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bear"
+},
+"M.1614688514.A.BDB": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "詢問漲停原因，無表態",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1614944598.A.603": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "提問虧損股為何仍會大漲",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1615340872.A.CB5": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "外資大賣超，判斷資金行情結束",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bear"
+},
+"M.1615486351.A.293": {
+"euphoria": 1,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "比較融資與信貸利率，計畫借錢買股",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1615957773.A.89F": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "分點囤貨，噴噴多",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1616109615.A.998": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "元大金做多，持股100張",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1616635048.A.6FD": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "藥物解盲後看多，目標停利200",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1617068177.A.900": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "主力發動快上車，有停損",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1617093270.A.33F": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "生技股即將噴，目標120到180",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1617124319.A.D7A": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "喊兆利突破上車，目標150",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1617156428.A.BE8": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "看好技術面，預計還有20-30的漲幅",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1617213125.A.0AC": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "看多尼克森, 目標120, 已進場",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1617256210.A.2D1": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "問0050未創新高原因",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1617264583.A.8CB": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "討論偏好創新高或回檔後上攻",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1617337322.A.066": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "稱讚貸款買股的反向指標",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1617610587.A.394": {
+"euphoria": 3,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "嘲笑空手小丑, 催促上車台積電長榮",
+"rubric": "overheat-v1",
+"sarcasm": true,
+"stance": "bull"
+},
+"M.1617696843.A.051": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "麗台連三漲停, 問見解",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1617770191.A.904": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "問新光金為何噴不上去",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1617875113.A.7B3": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "自選股大漲未買，持股不漲，問怎麼辦",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1618204394.A.C43": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "借錢給朋友，非市場話題",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1618227709.A.9B2": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "質疑營收新高獲利去向, 諷市場",
+"rubric": "overheat-v1",
+"sarcasm": true,
+"stance": "neutral"
+},
+"M.1618286337.A.BF3": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "鴻海回檔買進，計畫續加碼",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1618302900.A.487": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "比特幣創新高，報導式樂觀",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1618823071.A.884": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "已獲利，問如何賣出才不會回跌",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1618974466.A.831": {
+"euphoria": 1,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "考慮借100萬投資，詢問風險",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1618979100.A.21F": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "預測翻倍，突破加碼",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1619086358.A.303": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "炫耀單月獲利，資金重壓半導體",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1619434234.A.47A": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "詢問股市老手為何反對信貸融資",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1619505877.A.16E": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "提問散裝股為何不跌，偏看多",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1619618491.A.48A": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "賣早少賺欣興, 問判斷噴發",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1619745883.A.1D7": {
+"euphoria": 3,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "身家全押友達，看多到目標55",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1619754236.A.DB2": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "詢問漲停後續走勢判斷",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1619766745.A.110": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "提問運價指數，語氣略帶興奮但無明顯追價",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1619775030.A.DB3": {
+"euphoria": 3,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "歐印華航，認為利空是買點",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1619775708.A.E3C": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "嘲笑仍抱電子股的人，主張轉鋼鐵海運",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1620020986.A.B35": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "提出紙類可能領漲的概念",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1620022651.A.1A5": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "擔心下跌，考慮重壓VIX避險",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bear"
+},
+"M.1620088425.A.FCD": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "鋼鐵股大噴，認為還會大爆噴",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1620111924.A.D0C": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "全押虧損後檢討, 問是否只有自己",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bear"
+},
+"M.1620143789.A.ED3": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "FBX新高，想抄底",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1620223657.A.3DF": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "認為FBX暴漲後航運會反應",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1620226452.A.2EA": {
+"euphoria": 1,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "考慮借錢炒股，提問",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1620286646.A.13D": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "差點追高漲停，認為還沒到頂",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1620301189.A.24E": {
+"euphoria": 3,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "貸款100萬全押陽明，期待數倍獲利",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1620310563.A.D88": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "運價創新高，喊大家一起乘風破浪",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1620370231.A.2CF": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "看多京元電, 跌破40不可能",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1620380363.A.73C": {
+"euphoria": 3,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "宣稱700倍獲利，財富自由，語帶調侃",
+"rubric": "overheat-v1",
+"sarcasm": true,
+"stance": "bull"
+},
+"M.1620397127.A.160": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "FBX新高, 狂喊航運",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1620438140.A.BF8": {
+"euphoria": 3,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "信貸100萬加融資全押陽明",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1620711123.A.D67": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "詢問違約交割金額，語氣有點害怕",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1620787360.A.727": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "看好後市緩步向上，評論融資者",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1620790094.A.867": {
+"euphoria": 3,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "借錢大殺抄底，自認穩當",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1620792235.A.07A": {
+"euphoria": 3,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "歐印權值股，問幾個月財富自由",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1620810382.A.2FA": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "反思先前買房資金入市的想法",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1620868107.A.16A": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "嘲諷疫情噴股邏輯，語氣轉悲觀",
+"rubric": "overheat-v1",
+"sarcasm": true,
+"stance": "bear"
+},
+"M.1621050713.A.748": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "看空大盤，語氣反串鄉民",
+"rubric": "overheat-v1",
+"sarcasm": true,
+"stance": "bear"
+},
+"M.1621054710.A.323": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "疫情搶購下問歐印食品股能否財富自由",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1621057444.A.9FE": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "想歐印龍巖，問後續獲利空間",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1621077287.A.981": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "無融資持股，問放著就好",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1621087195.A.20F": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "提問越爛越噴是否會重演",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1621092414.A.978": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "申請信貸，怕錯過想追",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1621157436.A.D5E": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "長榮航看多，主張股價翻倍",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1621161215.A.35C": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "比較各國股市，提問看法",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1621169326.A.4B4": {
+"euphoria": 3,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "喊目標1250，嘲笑空方傻空",
+"rubric": "overheat-v1",
+"sarcasm": true,
+"stance": "bull"
+},
+"M.1621219156.A.0CF": {
+"euphoria": 0,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "槓桿虧損快爆倉，問該怎麼辦",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bear"
+},
+"M.1621227510.A.103": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "反串嘲諷防疫股持有者",
+"rubric": "overheat-v1",
+"sarcasm": true,
+"stance": "bear"
+},
+"M.1621239960.A.3BE": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "貸款撥款慢，擔心台股已回漲",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1621260604.A.12A": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "問停電概念股明天會不會噴",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1621491942.A.633": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "問漲停開關後隔天是否會噴",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1621670745.A.55C": {
+"euphoria": 3,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "現股改融資抄底，神之抄底財富自由",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1621672617.A.B14": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "主張別錯殺，全民發大財",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1621825846.A.53F": {
+"euphoria": 3,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "想全壓長榮個股期貨求提早退休",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1621947844.A.6F9": {
+"euphoria": 3,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "貸款100萬9成買台積電, 認為可長抱",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1622011594.A.62C": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "問航運貸款投資人是否已經退場",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1622038120.A.50E": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "友達歐印提問，語氣偏多",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1622125650.A.090": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "FBX創高，認為還會續漲",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1622174431.A.CBD": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "賣在90.8後悔，長榮續漲",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1622180038.A.EA6": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "龍巖上漲的提問，諷刺政府與信貸",
+"rubric": "overheat-v1",
+"sarcasm": true,
+"stance": "neutral"
+},
+"M.1622345244.A.2D7": {
+"euphoria": 3,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "貸款一次歐印，借錢配置",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1622649968.A.BD9": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "FBX與船運股創新高，語氣興奮",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1622735676.A.DFD": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "假設貸款買陽明，反串式樂觀",
+"rubric": "overheat-v1",
+"sarcasm": true,
+"stance": "bull"
+},
+"M.1622770040.A.D4D": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "航空股提問，質疑題材",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1622910641.A.210": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "銀彈備妥，計畫抄底航運與面板",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1623038922.A.86D": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "催買電子股，怕錯過",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1623060956.A.82A": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "面板營收提問，質疑市場",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1623224729.A.A43": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "問大盤壓縮後能否順勢加空",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bear"
+},
+"M.1623721023.A.DDE": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "回顧營收創高股後續走跌，提醒風險",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bear"
+},
+"M.1623766336.A.DAE": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "問航運是否讓一般人財富自由",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1623915260.A.F5C": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "外資空單很大，問要不要下車",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bear"
+},
+"M.1623996631.A.C80": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "反串嘲諷噴股，質疑虛漲",
+"rubric": "overheat-v1",
+"sarcasm": true,
+"stance": "bear"
+},
+"M.1624019892.A.00C": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "獲利創新高股價卻一路下跌，抱怨",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bear"
+},
+"M.1624066997.A.798": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "以存股計算多久達到財富自由",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1624098734.A.CA2": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "用貸款買股做最後一搏，選面板或航運",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1624240073.A.8A3": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "提問大盤跌航運漲的原因",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1624345089.A.DE6": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "空長榮, 嘲諷追船票的韭菜",
+"rubric": "overheat-v1",
+"sarcasm": true,
+"stance": "bear"
+},
+"M.1624596590.A.38F": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "看多聚亨, 漲停想追",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1624602879.A.784": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "基本面分析看多國喬，語氣理性",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1624630507.A.61E": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "押航運，財富自由打油詩",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1624769269.A.C5D": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "威剛做多，有進出場規劃",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1624862861.A.1CB": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "質疑公司不配息時股東的投資意義",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1624871852.A.D3F": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "航運與溫室效應關聯的提問",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1624883386.A.697": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "已信貸，猶豫再貸140萬放大本金",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1624886999.A.103": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "反諷分析師唱反調，台股仍續漲",
+"rubric": "overheat-v1",
+"sarcasm": true,
+"stance": "bull"
+},
+"M.1624896984.A.FBA": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "美股科技股上漲，持有台積電小幅得意",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1624968775.A.B17": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "歐印鋼鐵，怕錯過",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1625053187.A.108": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "航運獲利，問是否已達財富自由",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1625098599.A.757": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "指數與正二走勢的技術問題",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1625185039.A.D42": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "反串航海王財富自由梗",
+"rubric": "overheat-v1",
+"sarcasm": true,
+"stance": "bull"
+},
+"M.1625371950.A.1F2": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "討論台股上漲原因，語氣溫和",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1625409097.A.82D": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "台泥做多，分批計畫",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1625632062.A.F7C": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "FBX與Maersk創高原因的提問",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1625758883.A.282": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "詢問電子股何時全面噴發",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1625927436.A.C9C": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "航運營收不增，認為不妙想做空",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bear"
+},
+"M.1626159613.A.AC3": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "台股創高，興奮準備看房看車",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1626178285.A.A7A": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "認為反彈機會大，勸不要融資抄底",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1626353350.A.E4B": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "問高檔要加碼還是等回檔",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1626437409.A.DDA": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "質疑越處置越噴的說法",
+"rubric": "overheat-v1",
+"sarcasm": true,
+"stance": "bear"
+},
+"M.1626616998.A.994": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "歐印門檻提問，無槓桿",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1626624527.A.2BA": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "60以下無腦買，目標150",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1626793634.A.72C": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "長期放台積電，股息再投入試算",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1626831715.A.42D": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "提問創新高股票的停利方法",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1626914628.A.F27": {
+"euphoria": 3,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "借款全壓航運，宣稱已財富自由",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1626925853.A.1F9": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "問跟隨航海王發文是否會歐印",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1626942725.A.BDB": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "航運跌停後反彈，認為還會噴三倍",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1627348981.A.588": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "套牢中，漲停後提問",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1627400464.A.E16": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "普發現金能否帶動股市新高的提問",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1627485833.A.56B": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "問如何找一路噴的飆股",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1627878458.A.C24": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "新開戶、怕崩、想買美股",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1627882828.A.D69": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "喊航運股目標價，要人月底前別賣",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1627904233.A.FC5": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "討論書中定期定額調整方法",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1628228317.A.570": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "追航運被套，認為走勢不妙",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bear"
+},
+"M.1628319469.A.6FB": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "滿手紡織股，問如何解套",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1628682890.A.453": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "查資料來源的問題",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1628775270.A.925": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "散裝股看多，目標價20%",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1628783195.A.E6C": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "比較國際與台灣航運股，語氣偏悲觀",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1628823167.A.33D": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "除息後填息，問對存股族是否不利",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1628835466.A.C3D": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "反諷呼籲借貸全押，語氣嘲諷且擔心",
+"rubric": "overheat-v1",
+"sarcasm": true,
+"stance": "bear"
+},
+"M.1628870338.A.829": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "男友信貸投資，作者反對",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1629266569.A.48C": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "電腦股下跌，抱到心累",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bear"
+},
+"M.1629340266.A.1D5": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "提問中航台航上漲原因",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1630325897.A.A13": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "信貸買美股ETF，借錢計畫",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1630894266.A.B1A": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "指數創高，太神啦沒人賠",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1631034351.A.8CB": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "那斯達克新高，無腦買科技股，怕錯過",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1631692708.A.99A": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "聯華創高原因的提問",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1631887678.A.D4C": {
+"euphoria": 1,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "大量借貸投資，但已降低槓桿",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1632921467.A.715": {
+"euphoria": 3,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "信貸80萬想買股翻轉財富自由",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1633570233.A.102": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "認定台股打底完成，準備噴上去",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1633571335.A.BBC": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "提問市場為何上漲，無明顯表態",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1634044143.A.FF1": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "讚嘆醫療股暴漲, 鼓吹短線交易",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1634083085.A.DEF": {
+"euphoria": 3,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "宣稱財富自由在即，喊明年千元",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1634102311.A.875": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "分批加碼到沒錢，看長期翻倍",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1634107646.A.867": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "印度股市，盼台股反轉",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1634723815.A.93F": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "問停利時機, 有賣飛經驗",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1635124877.A.170": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "問ETF配息能否達成被動收入",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1635401923.A.5E4": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "連漲八根，沿五日線看多",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1636625951.A.738": {
+"euphoria": 1,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "低利貸款買特別股，理性算利差",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1636951638.A.201": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "提問上影線的技術分析含義",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1636966968.A.508": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "看多巨有, 目標130",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1637775277.A.825": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "融資主力進場，看挑戰百元，目標高",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1637851006.A.6E6": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "華航技術面看多，停利40元",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1638092972.A.637": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "TQQQ與TSLA抄底，認為疫情影響小",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1638330463.A.AA6": {
+"euphoria": 1,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "融資維持率高，問提現金",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1638371604.A.893": {
+"euphoria": 3,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "信貸55萬融資買股，結論可以借",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1639017925.A.50E": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "賣出後股價拉升，問要不要追回",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1639911912.A.4FD": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "3000萬財富自由與投資方式的提問",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1640184564.A.411": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "漲價族群提問",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1640354649.A.556": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "加碼15萬宏達電認購權證，預期暴賺",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1640482957.A.B26": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "詢問噴印相關概念股",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1640663860.A.25B": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "問鋼鐵股年後是否噴出",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1640745869.A.BA1": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "噴射多，目標6000",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1640858351.A.4E4": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "華邦電噴發，自認追高擔心",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1640861067.A.C3A": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "炫耀獲利，過去用融資與期貨",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1641204309.A.ED4": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "看台積電目標價1000，只買不賣",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1641290690.A.EDF": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "台指期看多噴射，預估三年到千元",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1641473107.A.365": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "認為科技股高點已過",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bear"
+},
+"M.1641823066.A.AD3": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "營收創高，喊買進目標前高",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1642001701.A.92D": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "怕錯過金融股，認為風險低又划算",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1642047163.A.E24": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "台積電不買是棒槌，明顯看多",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1642221274.A.E57": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "提問Netflix尾盤大漲原因",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1642301430.A.7D2": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "看智原將噴, 想開盤就追",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1642316722.A.E62": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "已買八成，想年終再歐印加碼",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1642691927.A.C9F": {
+"euphoria": 3,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "想借低利貸款買股，自信精準",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1643613242.A.D8C": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "躲崩等噴，年前多單很舒服",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1643642785.A.755": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "美股大漲，怕錯過想果斷上車",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1644148785.A.AB7": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "列多空理由，有停損價",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1644416844.A.8CA": {
+"euphoria": 3,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "停損無、嘲笑空方叫媽媽",
+"rubric": "overheat-v1",
+"sarcasm": true,
+"stance": "bull"
+},
+"M.1644741544.A.A15": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "富采喊翻倍目標價，樂觀",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1644898870.A.B29": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "問農藥股為何狂飆，持有已久",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1645149809.A.1B0": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "航空股看空提問",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bear"
+},
+"M.1645185720.A.32C": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "賣掉西瓜後股價大漲，懊悔抒發",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1645503620.A.B5C": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "問佳龍漲停原因與是否會被套",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1645781242.A.736": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "認為大勢已去，建議做空",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bear"
+},
+"M.1646141365.A.0B9": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "多TSM空2330套利，自嘲反串",
+"rubric": "overheat-v1",
+"sarcasm": true,
+"stance": "bull"
+},
+"M.1646288436.A.EFB": {
+"euphoria": 3,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "身家全押加碼260張，不停損",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1646749280.A.4F1": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "想用信貸抄底存股，認為滿地鑽石",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1647164737.A.ACF": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "分析翔名基本面與技術面看多",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1647439378.A.288": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "問美股小型股暴漲原因",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1647489007.A.8B8": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "提問追求翻倍是否該買投機股",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1648607016.A.EBF": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "比較金融股標的，理性討論",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1648799412.A.B30": {
+"euphoria": 3,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "全部庫存質借買進，見黑就買",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1651047577.A.D4E": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "智原歐印長期不停損，樂觀",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1651416735.A.27C": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "考慮信貸加碼市值型ETF放著",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1652071895.A.9E3": {
+"euphoria": 0,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "想用信貸全押放空外資提款股",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bear"
+},
+"M.1652136181.A.2BC": {
+"euphoria": 3,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "信貸50萬分批買ETF，自認可負擔",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1652329482.A.76B": {
+"euphoria": 3,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "信貸50萬換美金賭貶值，覺得不錯",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1655324063.A.3D2": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "升息仍上漲，請教為何美股走強",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1655823066.A.806": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "反串自嘲式看多買進",
+"rubric": "overheat-v1",
+"sarcasm": true,
+"stance": "bull"
+},
+"M.1655894433.A.21F": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "大盤弱仍追長榮航，開盤進場",
+"rubric": "overheat-v1",
+"sarcasm": true,
+"stance": "bull"
+},
+"M.1656409065.A.1FE": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "買富采245張, 看Micro LED",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1656654344.A.A2F": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "檢討單日虧損，擔心跌勢尚未見底",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bear"
+},
+"M.1656781818.A.68F": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "轉述朋友借錢炒股後虧損的經過",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1657626487.A.BBF": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "質疑年輕人借錢買股",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bear"
+},
+"M.1657723233.A.AA6": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "CPI利多為何股市反向的提問",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1658672808.A.8F1": {
+"euphoria": 3,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "天然氣期貨與基金all in多，看創新高",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1659119225.A.294": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "每月三萬定期定額，無借貸，問可行性",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1659680808.A.31C": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "想歐印科技股，預期還能大漲",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1661238399.A.981": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "信貸買美債套利，覺得划算",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1661566055.A.C61": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "替朋友增貸投資，偏好穩健標的討論",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1663069739.A.AD1": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "信貸買債券，覺得利差划算",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1663464757.A.B7C": {
+"euphoria": 1,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "問質押維持率, 考慮再質押",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1663549296.A.BDD": {
+"euphoria": 3,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "借錢買0050正二，疑似反串",
+"rubric": "overheat-v1",
+"sarcasm": true,
+"stance": "bull"
+},
+"M.1664290398.A.9ED": {
+"euphoria": 0,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "計算槓桿比例的方法問題",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1664357207.A.E6A": {
+"euphoria": 3,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "借300萬信貸準備買股，興奮想歐印",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1664719200.A.CE0": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "替小孩找五年翻倍股，期待大漲",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1665676719.A.5B8": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "問利空CPI為何美股上漲",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1666423701.A.31D": {
+"euphoria": 0,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "借錢做空大盤，看空並加碼",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bear"
+},
+"M.1669643085.A.069": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "討論鴻海與鴻華股價差異",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1669740856.A.AA8": {
+"euphoria": 1,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "證金質借的手續與制度提問",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1674349027.A.FD2": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "質疑受薪階級能否財富自由",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1676002536.A.585": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "分享凌群追價後停損反手經驗",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1676527424.A.DE0": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "諧擬歌曲，自嘲錯過飆股",
+"rubric": "overheat-v1",
+"sarcasm": true,
+"stance": "neutral"
+},
+"M.1680407552.A.E62": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "200萬加碼ETF，其中含正二",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1682353744.A.E92": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "台泥上漲原因提問",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1683279192.A.CFB": {
+"euphoria": 3,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "循環信貸質借300萬投資，認為不會斷頭",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1684477655.A.9B8": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "問書中「兩成就套利」的意思",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1684725690.A.7CC": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "看多裕隆, 目標破百",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1685710044.A.830": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "認為升息仍利股市，提問",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1686716875.A.A06": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "電子股噴發，怕錯過想上車",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1687145286.A.F52": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "面板股作多，設停損停利",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1687282259.A.67D": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "質疑為何要信貸買00878",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1687601477.A.52D": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "油價地緣政治提問",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1688242711.A.0C6": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "炫耀TQQQ半年獲利，不賣繼續存",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1689047746.A.735": {
+"euphoria": 3,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "信貸45萬投入ETF，認為年化報酬很穩",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1689898558.A.46A": {
+"euphoria": 3,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "無腦歐印短多，全押很有把握",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1690327804.A.4FC": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "緯創上車與否提問",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1690378594.A.711": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "怕錯過中元節概念股，車子跑了",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1690426092.A.6D1": {
+"euphoria": 1,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "想找可質押的台股美股ETF",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1691071140.A.B46": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "超導概念股低檔歐印，主張大漲",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1691281337.A.727": {
+"euphoria": 1,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "想借信貸買股，多數留言勸阻",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1691327482.A.186": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "除權後持續加碼，預期大漲",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1691501284.A.F76": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "詢問銀行貸款債ETF的概念",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1694472427.A.5C9": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "看多鴻海, 長期不停損",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1694523537.A.C23": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "景氣與大盤背離的提問",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1697604039.A.12E": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "預估目標價大漲一倍以上，重倉持有",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1697619128.A.6B4": {
+"euphoria": 1,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "貸款買美國短債，求低風險配息",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1698296086.A.604": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "質疑併購轉換股還有人瘋炒",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1698682196.A.2E1": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "詢問質押成本線與斷頭風險",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1700056758.A.96E": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "低位成長股，預測全年EPS破六",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1700788622.A.A97": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "抱怨英特爾漲幅勝過台積電",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1700849855.A.7FF": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "鼓吹信貸投資法，無自述部位",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1700881886.A.30D": {
+"euphoria": 1,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "比較信貸與融資利率，理性討論槓桿",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1701435047.A.7DB": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "康和證搶營收前買進，看11月大漲",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1701445173.A.D51": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "長紅追進試單，設停利70",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1701527631.A.427": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "提問炒股財富自由後的人生目標",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1701666372.A.736": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "庫存貸款開槓桿，玩一把的心態",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1702379375.A.260": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "定期定額美債ETF，詢問標的",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1702586514.A.027": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "怕錯過行情，想加碼進場",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1702812293.A.FB5": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "擔心借朋友錢加碼美債，詢問建議",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1703531495.A.16A": {
+"euphoria": 1,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "比較質押與2倍槓桿ETF",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1703658602.A.A2A": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "長榮看好明年獲利，嘲諷自稱高手者",
+"rubric": "overheat-v1",
+"sarcasm": true,
+"stance": "bull"
+},
+"M.1703734373.A.1F0": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "喊台積電今年最後上車，250萬買進",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1703829833.A.DA8": {
+"euphoria": 1,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "問循環質押買股可行性",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1703893753.A.B26": {
+"euphoria": 0,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "借錢凹單慘賠，後悔自述",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bear"
+},
+"M.1704770732.A.30B": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "提問降息時長短債漲跌差異",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1705115750.A.518": {
+"euphoria": 3,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "質押200萬買美債ETF，認為穩賺",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1705287127.A.B97": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "問45歲財富自由機率, 質疑倖存者偏差",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1705630147.A.924": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "質押買低波動高息股，規劃全壓市值",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1706938785.A.50F": {
+"euphoria": 3,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "想借信貸全押美債，心動",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1706942874.A.F41": {
+"euphoria": 3,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "信貸50萬all in高股息ETF",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1707384094.A.5D2": {
+"euphoria": 0,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "詢問永豐金質押開通流程與利率",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1708102002.A.C54": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "警示投等債質押風險",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bear"
+},
+"M.1708344821.A.452": {
+"euphoria": 3,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "台積電噴上月球，零股無腦買",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1708495379.A.B4D": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "預期明天大漲，已進場買入，準備穩賺",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1708551713.A.E09": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "財報與盤後漲幅報導，仍有疑慮",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1708582843.A.E37": {
+"euphoria": 1,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "比較質押台積電與期貨",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1708747461.A.482": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "嘲諷經濟學家預測降息",
+"rubric": "overheat-v1",
+"sarcasm": true,
+"stance": "neutral"
+},
+"M.1708854983.A.46D": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "想增貸1000萬買美債，問是否太衝",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1709002492.A.8A5": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "想質押借錢全部買費半ETF",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1709006321.A.4BD": {
+"euphoria": 1,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "質押借新還舊的合約問題，提問",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1709009020.A.334": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "計畫質押借錢加碼國泰半導體ETF",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1709430660.A.7C0": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "提問信貸加融資質押是否壓力大",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1709461533.A.985": {
+"euphoria": 3,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "信貸全壓TQQQ再轉台指，獲利炫耀",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1709649579.A.B40": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "擔心融資過高引發系統性風險",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bear"
+},
+"M.1709685405.A.34B": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "質疑歐印報酬差距的計算方式",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1709713311.A.5AE": {
+"euphoria": 0,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "銀行建議增貸買美債，多數人反對",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1709734261.A.DFC": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "台股強於美股，問末升段",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1709805734.A.57B": {
+"euphoria": 0,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "抱怨永豐質押維持率計算的制度",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1709864232.A.405": {
+"euphoria": 3,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "槓桿2.5倍質押美債，認為幾乎穩賺",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1710138610.A.965": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "高股息ETF選擇，偏多",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1710164850.A.848": {
+"euphoria": 0,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "問質押借新還舊制度, 假設情境",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1710297818.A.5F6": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "中信金新高，認為少主中興不遠",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1710338356.A.3A7": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "高股息ETF長期持有的理性說明",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1710339249.A.2F8": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "拉積盤空軍提問",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1710412621.A.B1E": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "想趁15元進場月配ETF",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1710518632.A.166": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "建倉120張，搭配質押加碼",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1710727236.A.A56": {
+"euphoria": 0,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "質押股票能否當財力證明的問題",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1710816124.A.084": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "質押買高股息，覺得很穩",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1710842444.A.46F": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "想追高但怕套牢，提問",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1710959130.A.E40": {
+"euphoria": 3,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "房貸800萬買債ETF再質押，自認低風險",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1710993608.A.6DB": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "認為質押優於信貸，已借2.6%",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1711188722.A.975": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "想借理財型房貸300萬投入股市",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1711200866.A.DCF": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "問漲價後能否噴，想賣掉解套",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1711415537.A.43B": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "翻倍是基本的，不用停損",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1711470578.A.45F": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "想用信貸買0050賺價差，正想利用",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1711584706.A.EC0": {
+"euphoria": 1,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "質押機制提問，想用質押借款",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1711641507.A.692": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "經濟學問題提問",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1711809958.A.B15": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "借2.5%貸款買美債，認為幾乎無風險",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1711819727.A.676": {
+"euphoria": 3,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "信貸300萬全押，分享獲利",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1711843347.A.D00": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "問韓股為何沒跟著創高",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1711959325.A.E6F": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "貸款投資風險提問",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1711978815.A.525": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "喊楠梓電保底100，今年看到，無借貸",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1712023759.A.6D8": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "增貸1200萬, 炫耀獲利轉美債套利",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1712626490.A.4DD": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "問台股為何噴，內資是否重要",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1713280342.A.575": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "台積電小買，理性",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1713338018.A.657": {
+"euphoria": 3,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "信貸500萬買債券ETF, 自認穩定套利",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1713504067.A.62A": {
+"euphoria": 1,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "討論信貸利息與空閒資金的風險",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1714053966.A.584": {
+"euphoria": 1,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "想質押美債借錢攤平，新手詢問",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1714060189.A.96C": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "家人增貸買配息ETF, 理性配置",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1714109307.A.E3C": {
+"euphoria": 1,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "質押踩額度限制，分享經驗",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1714443312.A.A3F": {
+"euphoria": 3,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "增貸550萬買ETF，跟它拚了",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1714912295.A.2A0": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "廣穎財報亮眼，看波段上漲60到70元",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1715084858.A.ABC": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "財報分析看多，設停損與停利",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1715515448.A.F38": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "反串嘲諷財富自由投資書標題",
+"rubric": "overheat-v1",
+"sarcasm": true,
+"stance": "neutral"
+},
+"M.1715581713.A.FBA": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "增貸150萬買ETF，仍在猶豫",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1715757113.A.E85": {
+"euphoria": 3,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "質押借4000萬入市，覺得穩",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1715778187.A.C43": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "借貸投資四年資產翻四倍, 經驗分享",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1716015994.A.3B7": {
+"euphoria": 3,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "信貸全押正二，自認可以執行",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1716398959.A.AAE": {
+"euphoria": 0,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "問賣出質押股後資產為何下降",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1716458236.A.87D": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "討論梭哈與定期定額，偏保守",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1716542335.A.ED9": {
+"euphoria": 3,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "質押買高股息ETF，宣稱無風險套利",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1716709406.A.058": {
+"euphoria": 1,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "比較信貸與質押，想增加資金",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1716940749.A.880": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "NVDA 看翻倍, 無停損",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1717229857.A.1D6": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "比較質押與融資成本的討論",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1717491506.A.58E": {
+"euphoria": 0,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "群益便利貸利率與借新還舊的問題",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1717556575.A.6E1": {
+"euphoria": 3,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "融資加碼航運，嘲笑唱空者",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1717594898.A.17D": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "ADR創高，隨便進場不追高說法矛盾",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1717918571.A.3A6": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "零股質押制度的抱怨與建議",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1718246416.A.7DD": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "看空大盤，持有反1ETF",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bear"
+},
+"M.1718462667.A.EA7": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "規劃ETF配置並質押買房，列出情境",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1718608411.A.2FE": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "隨時歐印與回檔策略討論",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1718696196.A.709": {
+"euphoria": 0,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "質押維持率風險經驗分享",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1718965498.A.659": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "質疑高價低獲利股, 提問",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1718987555.A.6A4": {
+"euphoria": 1,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "比較信貸與質押借款方式",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1719032608.A.23D": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "問長抱七年才翻倍是否好策略",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1719285296.A.09A": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "看空，嘲諷控盤與騙人上車",
+"rubric": "overheat-v1",
+"sarcasm": true,
+"stance": "bear"
+},
+"M.1719498983.A.01C": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "質押買ETF，認為穩賺利息差",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1719682409.A.B95": {
+"euphoria": 3,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "信貸加質押維持2倍槓桿，自認穩健",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1719715457.A.E2F": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "提醒質押維持率風險，勸人勿樂觀",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bear"
+},
+"M.1719818141.A.579": {
+"euphoria": 1,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "比較質押利率與券商服務",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1719842625.A.222": {
+"euphoria": 3,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "信貸200萬入市，自認風險可承受",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1720097719.A.CE1": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "皇昌連續紅K, 追高看突破",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1720434612.A.BC5": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "0050今年漲46%，問是否正常",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1720595740.A.D90": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "後悔沒早買，怕錯過上車",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1720604632.A.B55": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "擔心質押信貸追價後無人接刀",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1720610462.A.2B8": {
+"euphoria": 1,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "問還能否貸款，抱怨房貸與美債限制",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1720743191.A.65D": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "認為降息後股市應該上漲，溫和",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1721235246.A.ECD": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "質押斷頭風險提問，嘲諷漲跌停",
+"rubric": "overheat-v1",
+"sarcasm": true,
+"stance": "neutral"
+},
+"M.1721376223.A.8F1": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "買空與價外put, 嘲諷質押融資者被殺",
+"rubric": "overheat-v1",
+"sarcasm": true,
+"stance": "bear"
+},
+"M.1721614394.A.8E2": {
+"euphoria": 1,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "質押持股維持率，問大盤跌到多少要擔心",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1721616125.A.93A": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "信貸分批抄底，問這操作是否可行",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1721617470.A.253": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "問台幣貶值會到哪裡",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1721739442.A.7B3": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "提問質押利率超過3%是否不適合",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1721741758.A.F2F": {
+"euphoria": 3,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "信貸質押加槓桿買美債，認為金融股會發財",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1721792805.A.F5D": {
+"euphoria": 3,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "信貸攤平正二，認為大盤會漲回",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1722237170.A.50F": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "創新高後崩盤，檢討虧損",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bear"
+},
+"M.1722536755.A.85D": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "看衰景氣, 想清股買3倍債ETF",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bear"
+},
+"M.1722613465.A.EC2": {
+"euphoria": 3,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "信貸全押台指空單，想靠此退休",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bear"
+},
+"M.1722785524.A.C53": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "提問QE是否會推動股市上漲",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1722818438.A.079": {
+"euphoria": 0,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "質押維持率很低，擔心被強制處分",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1722822138.A.B90": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "看大盤跌, 認同銀行限貸",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bear"
+},
+"M.1722930823.A.7C6": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "喊無限多、目標3000，問就是買",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1723124738.A.31C": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "疑問：台股與美股反應為何差異大",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1723365123.A.5F1": {
+"euphoria": 3,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "質押670萬滿額，正二為主力加槓桿",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1723702939.A.D92": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "信貸買美股，計畫質押正2再買回美股",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1723765536.A.AC1": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "自稱做空，擔心被軋空",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bear"
+},
+"M.1724052889.A.EA0": {
+"euphoria": 1,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "高息債ETF質押提問",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1724202597.A.F65": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "擔心房價與大盤接盤不足",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bear"
+},
+"M.1724319111.A.90F": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "縮表與美股提問",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1724836518.A.54B": {
+"euphoria": 1,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "質押現金流支應買房，詢問風險",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1724987163.A.64F": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "盤中當沖看多，喊敢跟就上",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1725353794.A.1B9": {
+"euphoria": 1,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "找可質押債ETF的券商，準備攤平",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1725668963.A.84E": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "浮虧想砍股換債券ETF，擔心",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bear"
+},
+"M.1725932751.A.3B9": {
+"euphoria": 3,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "立刻入伍手續搶質押，覺得穩",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1727249604.A.68D": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "晟銘電高檔留倉，有斷頭風險",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1727364418.A.7EF": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "反向操作被軋, 問如何避免",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1727977878.A.3FC": {
+"euphoria": 1,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "信貸買美債ETF，保守規劃",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1728047926.A.2EA": {
+"euphoria": 3,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "嘲笑空方，喊衝進去就對了",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1728052419.A.0D9": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "停損後想買回的提問",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1728485737.A.6A3": {
+"euphoria": 1,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "借款投00631L，問還款方案",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1728690504.A.B76": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "轉述同事期貨策略, 好奇質疑",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1728827838.A.A75": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "看上20元，長期獲利可期",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1728983108.A.0EE": {
+"euphoria": 3,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "信貸借滿買正二，規劃以股息還款",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1729492894.A.9A6": {
+"euphoria": 1,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "打算質押存股，記錄辦理過程",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1729602052.A.331": {
+"euphoria": 3,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "建議質押再質押買債ETF，稱送分題",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1730094611.A.237": {
+"euphoria": 1,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "問股票質押合併維持率的算法",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1730893614.A.378": {
+"euphoria": 3,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "美債ETF質押三層開爆，不必停損",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1731071410.A.B59": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "分析質押好處，認為效益有限",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1732942648.A.D2F": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "可轉債能否質押的制度問題",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1733196141.A.430": {
+"euphoria": 0,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "質押標的股息縮水，套牢擔心",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bear"
+},
+"M.1733487667.A.BD1": {
+"euphoria": 3,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "已借出第三層質押資金，一次全買陽明",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1733495142.A.F5B": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "爆量漲停，喊翻倍目標",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1734233298.A.AC8": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "NVDL 90%，明年翻倍期待",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1734676715.A.A7A": {
+"euphoria": 1,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "理性比較結構型商品與質押的風險",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1735270590.A.C0D": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "主張零股應可質押，屬制度建議",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1735660229.A.095": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "信貸加融資，炫耀已實現獲利",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1735898184.A.27E": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "理性討論高股息ETF配息",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1736175660.A.5AF": {
+"euphoria": 3,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "多筆借貸加槓桿，績效94%，展望2025",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1736480800.A.64C": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "華電網最後上車，目標挑戰前高",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1736497435.A.D10": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "質押放大資金配息債ETF，覺得吸引",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1736655069.A.357": {
+"euphoria": 1,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "比較融資與質押利率，考慮用融資槓桿",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1737550627.A.06E": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "增貸加質押買ETF，認為低風險",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1739070969.A.D57": {
+"euphoria": 1,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "定期定額美股ETF，想找可質押券商",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1739319747.A.A7E": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "翻倍目標，改追多",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1739581411.A.975": {
+"euphoria": 3,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "借信貸加槓桿買指數，覺得穩健",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1739596672.A.06A": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "英特爾拆分後股價走勢的提問",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1740196643.A.C07": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "主張信仰長抱，認為能財富自由",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1742043526.A.CEA": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "底部卡位，目標翻倍",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1742526966.A.0DE": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "質疑質押利率高於報酬，提問",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1743119581.A.15E": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "看多金益鼎, 預期獲利強勁",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1743171282.A.F79": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "勸退信貸投資，附利息試算",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1743394497.A.600": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "台積電可質押，認為是買點",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1743432647.A.34F": {
+"euphoria": 1,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "想質押買高息ETF，問利率",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1743730293.A.69A": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "歐印套牢，擔心壓力與心理煎熬",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bear"
+},
+"M.1743764444.A.83A": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "看好美債避險，目標價與獲利期待",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1743943527.A.8B4": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "緯穎看多，預計明日抄底噴出",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1743997269.A.8CB": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "認為美債剛起漲，想賣股換債",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1744151561.A.03C": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "討論美國關稅與製造業回流影響",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1744170045.A.213": {
+"euphoria": 0,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "反諷大師股債數學，質押風險",
+"rubric": "overheat-v1",
+"sarcasm": true,
+"stance": "bear"
+},
+"M.1744179952.A.BB9": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "替朋友問，求穩買美債",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1744229426.A.B5E": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "信貸剛撥款，想明天加碼買進",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1744256957.A.01E": {
+"euphoria": 3,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "信貸加現股，覺得穩定安全",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1744363646.A.070": {
+"euphoria": 1,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "質押借款換股買正2想救報酬",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1744643806.A.F2C": {
+"euphoria": 1,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "借貸投資分享，承認已達極限",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1744688741.A.079": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "申購主動型ETF，半年後再評估加碼",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1744696346.A.576": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "質押買正二，問風險",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1745230757.A.E25": {
+"euphoria": 0,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "股災中質押維持率的風險管理",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1745672755.A.911": {
+"euphoria": 1,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "信貸利率偏高，想借錢買高股息ETF",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1745941587.A.256": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "認為已見底，計畫低利質押買進",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1746118097.A.382": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "質疑數據差美股卻噴",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bear"
+},
+"M.1746416605.A.625": {
+"euphoria": 0,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "嘲諷大師多層質押與股債配",
+"rubric": "overheat-v1",
+"sarcasm": true,
+"stance": "bear"
+},
+"M.1746623306.A.EDC": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "提問恐慌期是否有人信貸全押",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1746856497.A.A8F": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "質押流程的提問",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1748092111.A.41E": {
+"euphoria": 1,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "比較房貸與質押現金流，提醒風險",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1749211221.A.536": {
+"euphoria": 1,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "討論美債質押時機，認為美債不易破底",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1749728527.A.35B": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "美債增貸提問，質疑理專",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1749908162.A.4AD": {
+"euphoria": 1,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "高槓桿但反省風險與維持率",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1750402611.A.6E2": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "規劃循環信貸壓短債ETF，利差思維",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1750941888.A.EF0": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "看空長榮，短線空",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bear"
+},
+"M.1751465131.A.F60": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "非農負值美股仍漲的原因提問",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1751670968.A.CA3": {
+"euphoria": 3,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "增貸買台積，目標十年翻倍，覺得穩",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1751857774.A.BA5": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "疑問：國票金漲停原因",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1752062843.A.1F5": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "看多精測, 目標1300",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1752242772.A.839": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "想借信貸80-100萬買00965",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1752720813.A.E31": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "看美股, 00858除息前考慮買",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1753086160.A.B99": {
+"euphoria": 1,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "比較質押利率與券商，準備長期質押",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1753261294.A.F1F": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "中石化喊翻倍，明天追價",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1753411101.A.908": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "漲停後想追，停損無",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1753455951.A.BB3": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "萬海目標180，不停損，樂觀",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1753460807.A.530": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "後悔買不夠，還想加碼",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1753959454.A.538": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "認定關稅底定後必大漲",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1754404489.A.F29": {
+"euphoria": 1,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "詢問質押斷頭與融資的差異",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1754532149.A.BA6": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "問銀行信貸電話與利率",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1754644878.A.1F4": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "質押加理財房貸互相補位，加碼意願高",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1754832237.A.EDE": {
+"euphoria": 1,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "質押與融資額度的操作問題",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1754901943.A.F26": {
+"euphoria": 1,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "考慮信貸買債券ETF，理性提問",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1754906104.A.972": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "提問大家靠什麼商品達成翻倍",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1754942560.A.703": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "看機器人題材, 預期中美跟進",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1755172507.A.737": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "大戶鎖碼，認為會連續噴",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1755506895.A.4FA": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "廣宇無腦多，喊閉眼也會漲到50",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1755512863.A.6A6": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "炫耀今年翻倍獲利，無借貸",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1755573848.A.0F5": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "倫巴底貸款制度與利率資訊",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1756023465.A.757": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "跟流油哥喊多, 跌就買",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1756552044.A.4DD": {
+"euphoria": 3,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "長榮存股宣稱財富自由，不設停損",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1756552804.A.FBC": {
+"euphoria": 3,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "宣稱長虹必穩，喊財富自由，市價買",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1756698290.A.794": {
+"euphoria": 1,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "規劃降息後長期質押操作，提問",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1756977746.A.64C": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "討論資金輪動與長抱策略",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1757123744.A.35F": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "增貸千萬投入0050或正2",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1757127276.A.773": {
+"euphoria": 3,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "質押遇大漲想還舊借新加碼",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1757247058.A.D60": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "供應鏈題材，長線目標翻倍",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1757492561.A.D10": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "信貸剛下來, 想加碼追大盤",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1757504846.A.B88": {
+"euphoria": 0,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "質押維持率提問",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1757600896.A.B27": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "疑問：好壞消息都被解讀成利多",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1757648833.A.B00": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "看多華榮, 目標50元",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1757697988.A.1EB": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "比較定期定額與見綠就買的做法",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1757736162.A.4EE": {
+"euphoria": 3,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "信貸加融資全力開槓桿，求升級大房",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1758003412.A.83C": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "考慮買009800，純討論",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1758012690.A.1AA": {
+"euphoria": 3,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "全部質押加碼長榮，穩賺不賠，財富自由",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1758077439.A.E32": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "市價追台亞，認為會翻倍",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1758102900.A.03C": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "富采喊翻倍，目標60元",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1758238170.A.CF2": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "考慮依特斯拉目標押身家, 仍存疑",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1758531845.A.66D": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "考慮改歐印，情緒低落，未借錢",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1759719132.A.15B": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "黃金將破4000，怕錯過想進場",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1759819130.A.BDB": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "AI賣鏟子股已噴，問是否買00662",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1759900137.A.5C9": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "空手想進場買0050，認為回檔必創高",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1760001086.A.13E": {
+"euphoria": 1,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "以質押股票當購屋預備金，理性",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1760042165.A.94F": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "計畫質押借15萬買0050與正2",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1760081243.A.431": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "1.8倍槓桿長期投資，已先行降曝險",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1760142434.A.53F": {
+"euphoria": 3,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "全部押注不停損，還想質押再投入",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1760153051.A.08D": {
+"euphoria": 1,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "空單獲利，判斷頭部，用槓桿平台",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bear"
+},
+"M.1760416639.A.9D2": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "認為股利變差，質疑股價為何還漲",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bear"
+},
+"M.1760531363.A.D02": {
+"euphoria": 0,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "質押股票再平衡是否觸發處分的問題",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1761545994.A.E4D": {
+"euphoria": 3,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "炫耀大漲，嘲笑空軍",
+"rubric": "overheat-v1",
+"sarcasm": true,
+"stance": "bull"
+},
+"M.1761895941.A.70E": {
+"euphoria": 0,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "質押維持率與帳戶制度的問題",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1762094548.A.56D": {
+"euphoria": 0,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "信貸4%是否該續抱0050，考慮還款",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1762307339.A.4E8": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "看多華東, 買22.65目標40",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1762327715.A.3C7": {
+"euphoria": 1,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "定期定額與信貸一筆提問",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1762572801.A.533": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "FSD數據成長，堅定持有不賣",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1762993632.A.23C": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "已歐印ETF，提問大跌時如何加碼",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1763448191.A.6A1": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "NV財報成長率提問",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1763651712.A.1AD": {
+"euphoria": 1,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "分享質押與借券細節，理性談利率",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1763789492.A.048": {
+"euphoria": 1,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "有信貸，問要還款或加碼",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1763874944.A.806": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "規劃增貸2500到4300萬投資，請板友檢視",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1764158087.A.C2E": {
+"euphoria": 0,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "考慮質押，但擔心追繳",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1764723462.A.C0D": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "定期定額，問留預備金勝率",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1765015990.A.EE3": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "怕錯過CPO行情，考慮認錯上車",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1765640913.A.F03": {
+"euphoria": 1,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "想用房屋增貸投股，詢問法規與門路",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1766668399.A.F9F": {
+"euphoria": 3,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "借貸曝險170%以上, 獲利77%",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1766937313.A.E12": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "回測樂觀，存款退休，無借貸",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1767013441.A.3B4": {
+"euphoria": 1,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "永豐質押心得，有利弊",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1767066485.A.832": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "槓桿質押年報獲利58%，仍期待續漲",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1767102466.A.77F": {
+"euphoria": 3,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "信貸買槓桿ETF，借錢加槓桿且認為穩",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1767114331.A.364": {
+"euphoria": 3,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "炫耀八位數，宣稱接近財富自由，用信貸質押",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1767188562.A.C49": {
+"euphoria": 3,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "大量增貸質押，計畫加槓桿三倍",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1767690834.A.490": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "低檔進場喊拚了，樂觀追進",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1767767592.A.859": {
+"euphoria": 3,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "信貸300萬，考慮一次全押大盤",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1768695063.A.24B": {
+"euphoria": 3,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "借貸質押全押股市，想靠此躺平",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1769265862.A.0D3": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "信貸買0050加質押，家人反對",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1769490094.A.7DB": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "問關稅升高股市反漲的邏輯",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1769574505.A.B33": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "質疑記憶體報價趨緩仍上漲，提問",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1770803978.A.97E": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "信貸借新還舊準備投入大盤",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1770819953.A.2B1": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "貸款違約率上升，提醒流動性風險",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bear"
+},
+"M.1771234010.A.7D0": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "台積質押槓桿加碼計畫",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1771684309.A.D41": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "崴寶翻倍喊單，本益比低",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1771937932.A.6A4": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "喊閉眼進場，波段目標翻倍",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1772175893.A.FE4": {
+"euphoria": 3,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "借千萬重壓記憶體，覺得勝率高",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1773126416.A.527": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "問台股是否要噴，無重注",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1773633073.A.590": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "美光目標500，看好業績噴發",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1775091800.A.8A2": {
+"euphoria": 1,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "已買進，想借錢加碼，懊悔進場時機",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1775980010.A.1D4": {
+"euphoria": 0,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "詢問質押後集保app交易明細的顯示",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1776156901.A.ECF": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "考慮信貸加碼，猶豫中",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1776222712.A.B67": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "比較正2與質押的數學報酬",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1776476094.A.A9D": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "已質押借180萬，計畫再借開槓桿",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1776662905.A.DEF": {
+"euphoria": 1,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "詢問ETF質押利率，有槓桿念頭",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1776685616.A.363": {
+"euphoria": 0,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "問股票質押借款的操作方式",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1776698074.A.A5E": {
+"euphoria": 1,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "問元大證金維持率計算方式",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1776876803.A.ED7": {
+"euphoria": 0,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "檢討信貸加質押的慘痛虧損",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bear"
+},
+"M.1777080332.A.F00": {
+"euphoria": 1,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "質押額度滿，問借新還舊能否換約",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1777193529.A.B35": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "詢問他人質押操作風險",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1777225735.A.829": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "期貨追漲FOMO，有槓桿",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1777261095.A.C14": {
+"euphoria": 0,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "詢問質押利率突然調高原因",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1777740395.A.915": {
+"euphoria": 0,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "詢問股票質押與借券的操作問題",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1777784918.A.ACE": {
+"euphoria": 1,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "質押利率提問，已質押想擴大",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1778031849.A.5B7": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "擔心質押限縮衝擊台股",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bear"
+},
+"M.1778136849.A.F35": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "台指期進出，貪念想再上車",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1778144810.A.97F": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "探針概念股研究，最看好新特",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1778157339.A.79B": {
+"euphoria": 3,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "信貸全押正二，認為無腦又幸福",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1778323225.A.20E": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "問他人貸款投資的做法與風控",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1778483825.A.901": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "低檔題材股，推薦明天進場",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1778735605.A.6A6": {
+"euphoria": 0,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "抱怨質押額度被限制，制度問題",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1779173114.A.599": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "炫耀台指期獲利，以槓桿期貨獲利",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1779518252.A.270": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "推薦光鼎，預期CPO題材大漲",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1779938030.A.2F0": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "持有電力概念股，問是否還會噴",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1780305655.A.A23": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "追概念股漲停，明早開盤進場",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1780482716.A.4C6": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "喊翻倍，追漲停股明顯樂觀",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1780708409.A.300": {
+"euphoria": 0,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "貸款買股全賣, 自嘲股神, 反諷撿鑽石",
+"rubric": "overheat-v1",
+"sarcasm": true,
+"stance": "bear"
+},
+"M.1781590938.A.E1A": {
+"euphoria": 0,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "質押除息成本問題，已有質押經驗",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1781679250.A.F4A": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "認為金融股超出基本面",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bear"
+},
+"M.1781748198.A.537": {
+"euphoria": 0,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "元大證金質押自動展延分享",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1782027982.A.E1E": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "質押換正二想補到兩倍槓桿，有壓力",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1782132702.A.5A2": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "喊MCU包牌歐印，追漲明顯",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1782383313.A.EE4": {
+"euphoria": 1,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "詢問可質押借錢的券商，想加碼ETF",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1782785379.A.1E9": {
+"euphoria": 3,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "歐印營收創高股，說不贏也難",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1782819984.A.8B0": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "推薦安可，目標挑戰翻倍",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1782873918.A.65E": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "大虧自嘲，結尾反話祝賀數錢",
+"rubric": "overheat-v1",
+"sarcasm": true,
+"stance": "bear"
+},
+"M.1783010691.A.552": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "宏達電看空，嘲諷產品與高層",
+"rubric": "overheat-v1",
+"sarcasm": true,
+"stance": "bear"
+},
+"M.1783082853.A.20A": {
+"euphoria": 3,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "四貸同堂加槓桿，績效95%炫耀",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1783126109.A.7E1": {
+"euphoria": 3,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "質押1140萬加信貸重壓, 帳上獲利大",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1783239600.A.E13": {
+"euphoria": 1,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "半年報，含信貸質押的檢討",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1783417668.A.CAE": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "質疑券商禁止正二質押",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1783583069.A.4D8": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "南茂喊進場，100元進不停損，看一百五",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1783692061.A.D83": {
+"euphoria": 1,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "考慮信貸120萬投資VT，理性提問",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1783865767.A.CFD": {
+"euphoria": 0,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "分享用質押實現後進先出的做法",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1783937802.A.CB1": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "喊送分題，明天直接進場",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1784219551.A.BB7": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "詢問大股東解除質押的股價影響",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1784963030.A.73F": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "推廣自製股票App，無多空表態",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1785219112.A.FD7": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "信貸抄底計畫，借錢買正二",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1785257350.A.776": {
+"euphoria": 0,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "質押2000萬，猶豫獲利了結",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1785394121.A.C0D": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "質押利率是否為底部指標",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1786440242.A.B1B": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "百一轉機，明天進場，目標高",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1787193072.A.4BF": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "喊多，叫人用力買、跟上",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1787326905.A.1FB": {
+"euphoria": 3,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "千載難逢歐印，預估EPS高成長，全押",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1787379952.A.DB3": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "曝險200%，計畫減碼降槓桿",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1787386552.A.58A": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "喊多益航，目標翻三到四倍",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1787561732.A.56A": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "剛開質押戶，想質押買房再灌股市",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1787625038.A.03C": {
+"euphoria": 3,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "長榮財富自由喊單，不停損",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1787635753.A.F8E": {
+"euphoria": 1,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "技術討論，問DRAM股價是否續漲",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1788141023.A.BF5": {
+"euphoria": 0,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "質押結清通知，提問",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1789223736.A.6D4": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "質疑指數正二不能質押的制度",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1789535136.A.863": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "借錢買正2與高股息，擔心被套",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1790857493.A.998": {
+"euphoria": 3,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "質押加槓桿，FOMO想再全押正二",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1790857496.A.622": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "退休後增貸800萬，比較投資選項",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1791089857.A.52B": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "主張低利槓桿加速累積, 問可接受程度",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1791269705.A.3CF": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "想用庫存信貸再加槓桿",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1791380328.A.5AD": {
+"euphoria": 3,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "信貸撥款後一鍵全押0050，不設停損",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1791397375.A.EA6": {
+"euphoria": 3,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "信貸500萬加碼Nvidia，歐印",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1791522087.A.1B8": {
+"euphoria": 3,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "借貸千萬績效兩千萬，認為工作很穩",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1791798021.A.0E2": {
+"euphoria": 0,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "券商股票借貸與質押規則的心得",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1791888294.A.26D": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "低檔題材股，捨高檔轉買美律",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1792303450.A.D27": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "質押200萬加碼，猶豫歐印",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1792726324.A.15B": {
+"euphoria": 3,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "五貸同堂開槓桿，全壓正二0050",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1792820538.A.5A0": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "想質押美股換台幣買正二，股匯雙賺",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1793001542.A.7AD": {
+"euphoria": 0,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "擔心質押維持率與續約",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1793101231.A.CDE": {
+"euphoria": 0,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "航運淡旺季提問",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "neutral"
+},
+"M.1793181355.A.97C": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "記憶體短缺，期待再噴數倍",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1793184414.A.7A8": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "主張質押買ETF做波段，認為最佳",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1793324318.A.75E": {
+"euphoria": 2,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "500萬貸款配置00953B與正二",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1793886021.A.B51": {
+"euphoria": 0,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "ETF質押逼近斷頭，考慮還款或賣股",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bear"
+},
+"M.1794537127.A.950": {
+"euphoria": 3,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "狂喊富喬400元，嘲笑楠梓電持有者",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+},
+"M.1795255692.A.7D4": {
+"euphoria": 0,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "擔心1200萬質押槓桿，想減部位",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bear"
+},
+"M.1795352535.A.C0E": {
+"euphoria": 0,
+"leverage": true,
+"model": "claude-haiku-5-5",
+"reason": "擔心股票跌後貸款被要求還款",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bear"
+},
+"M.1795446511.A.7CA": {
+"euphoria": 2,
+"leverage": false,
+"model": "claude-haiku-5-5",
+"reason": "想追買0050並全投入剩餘資金",
+"rubric": "overheat-v1",
+"sarcasm": false,
+"stance": "bull"
+}
+}
+}

@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "site/backtest/index.html"
+        ],
+        "createdAt": "2026-11-29T03:58:42.499Z",
+        "reason": "Claude: the 回測 section tabs sit on the page-head band's bottom rule on purpose (underline tabs, documented under Section tabs in DESIGN.md); the tab labels keep about 10px of vertical inset inside the 44px tabs"
+      }
+    ]
+  }
+}
