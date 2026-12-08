@@ -27,3 +27,4 @@ dist/
 research/push-sentiment/*.sqlite*
 research/push-sentiment/*.jsonl
 research/push-sentiment/*.json
+research/push-sentiment/first-batch/

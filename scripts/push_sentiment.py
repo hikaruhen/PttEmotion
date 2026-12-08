@@ -33,6 +33,7 @@ TZ = dt.timezone(dt.timedelta(hours=8))
 VERSION = 'push-direction-v1'
 LABELS = ('bullish', 'bearish', 'neutral', 'mixed', 'unknown', 'unrelated')
 TARGETS = ('market', 'stock', 'sector', 'other')
+MARKETS = ('taiwan','overseas','cross_market','unspecified')
 VALID = LABELS[:3]
 WEIGHTS = {'盤中閒聊': 3, '盤後閒聊': 3, '其他市場閒聊': 2, '心得': 2, '標的': 2,
            '新聞': 1, '情報': 1, '請益': 1}
@@ -376,6 +377,47 @@ def validate_label(r):
     return {k: r[k] for k in ('label', 'target', 'reason')}
 
 
+def import_assistant(a):
+    """匯入助理逐筆標記。完成分類不等於通過獨立品質評估。"""
+    manifest=json.loads(Path(a.manifest).read_text(encoding='utf-8'))
+    if file_hash(a.input)!=manifest['source_sha256']:raise ValueError('凍結資料雜湊不符')
+    units=read_jsonl(a.input); expected={r['id']:r for r in units}
+    if len(expected)!=len(units) or len(units)!=manifest['units'] or len({r['post_id'] for r in units})!=manifest['articles']:
+        raise ValueError('凍結資料筆數、文章或ID不符')
+    labels=read_jsonl(a.labels);seen=set();batches=collections.Counter()
+    for p in labels:
+        validate_label(p)
+        if p.get('market') not in MARKETS or not p['reason'].strip() or len(p['reason'])>200:raise ValueError('討論市場或理由格式錯誤')
+        if p['id'] in seen:raise ValueError('重複標記ID')
+        if p['id'] not in expected or p['input_hash']!=expected[p['id']]['input_hash']:raise ValueError('標記ID或輸入雜湊不符')
+        if p.get('backend')!='assistant_session' or p.get('annotation_version')!=manifest['annotation_version'] or p.get('independent_validation') is not False:
+            raise ValueError('助理標記來源不符，不能宣稱獨立驗證')
+        if any(k.startswith('human_') for k in p):raise ValueError('助理標記不得填入人工真值欄位')
+        seen.add(p['id']);batches[p['batch']]+=1
+    if seen!=set(expected):raise ValueError('分類缺漏，不能宣稱完成')
+    if max(batches.values(),default=0)>75:raise ValueError('每批不得超過75個單位')
+    log=read_jsonl(a.review_log)
+    reviewed={r['id']:r for r in log}
+    queue=json.loads(Path(a.review_queue).read_text(encoding='utf-8'))
+    required={units[i]['id'] for i in queue['queue']}
+    if not required.issubset(reviewed):raise ValueError('指定自我查核尚未完成')
+    for p in labels:
+        if p['label'] in ('unknown','mixed') and p['id'] not in reviewed:raise ValueError('仍有未查核的不明或混合標記')
+        if p['id'] in reviewed and any(p[k]!=reviewed[p['id']]['after'][k] for k in ('label','target','market','reason')):
+            raise ValueError('查核紀錄與最後標記不一致')
+    srows=sorted(labels,key=lambda p:p['source_index'])
+    write_jsonl(a.out,srows)
+    initial={r['id']:r for r in read_jsonl(a.initial_labels)}
+    report={'kind':'same_assistant_self_review','units':len(labels),'batches':len(batches),
+            'max_batch_size':max(batches.values()),'uncertain_checked':len(queue['uncertain']),
+            'stratified_sample_checked':len(queue['sample']),'reviewed_units':len(reviewed),
+            'label_changes':sum(initial[p['id']]['label']!=p['label'] for p in labels),
+            'independently_validated':False,'source_sha256':manifest['source_sha256'],
+            'annotation_version':manifest['annotation_version'],'labels_sha256':file_hash(a.out)}
+    write_json(str(a.out)+'.report.json',report)
+    print(json.dumps(report,ensure_ascii=False))
+
+
 def classify(a):
     with tempfile.TemporaryDirectory() as temp:
         with closing(sqlite3.connect(Path(temp)/'checkpoint.sqlite')) as checkpoint:
@@ -477,14 +519,19 @@ def aggregate(rows, predictions):
     grouped = {}
     for u in rows:
         state = grouped.setdefault(u['date'], {'units':0,'articles':set(),'accounts':collections.Counter(),
-                    'unknown':0,'missing':0,'targets':collections.Counter(),'votes':{}})
+                    'unknown':0,'missing':0,'targets':collections.Counter(),'votes':{},'labels':collections.Counter(),
+                    'markets':collections.Counter(),'categories':{}})
         state['units']+=1; state['articles'].add(u['post_id']); state['accounts'][u['uid']]+=1
+        catstate=state['categories'].setdefault(u['category'],{'units':0,'articles':set(),'labels':collections.Counter()})
+        catstate['units']+=1;catstate['articles'].add(u['post_id'])
         p=lookup.get((u['id'],u['input_hash']))
         if p is None:
             state['missing']+=1
             continue
         validate_label(p)
         state['targets'][p['target']]+=1
+        state['labels'][p['label']]+=1;catstate['labels'][p['label']]+=1
+        state['markets'][p.get('market','unspecified')]+=1
         if p['label'] not in VALID:
             state['unknown']+=1
             continue
@@ -495,11 +542,15 @@ def aggregate(rows, predictions):
         cats = collections.defaultdict(list)
         for (cat, pid), votes in state['votes'].items(): cats[cat].append([v/sum(votes) for v in votes])
         groups = []
-        for cat, vals in sorted(cats.items()):
-            rate = [statistics.mean(v[i] for v in vals) for i in range(3)]
-            groups.append({'category': cat, 'weight': WEIGHTS.get(cat, 0), 'articles': len(vals),
-                           'bullish': rate[0], 'bearish': rate[1], 'neutral': rate[2]})
-        eligible = [g for g in groups if g['weight']]
+        for cat, counts in sorted(state['categories'].items()):
+            vals=cats[cat];rate=[statistics.mean(v[i] for v in vals) if vals else None for i in range(3)]
+            scorable=sum(counts['labels'][c] for c in VALID);included=scorable if WEIGHTS.get(cat,0) else 0
+            groups.append({'category':cat,'weight':WEIGHTS.get(cat,0),'articles':len(vals),
+                           'total_articles':len(counts['articles']),'units':counts['units'],
+                           'label_counts':{c:counts['labels'][c] for c in LABELS},'scorable_units':scorable,
+                           'included_units':included,'excluded_units':counts['units']-included,
+                           'bullish':rate[0],'bearish':rate[1],'neutral':rate[2]})
+        eligible = [g for g in groups if g['weight'] and g['articles']]
         def score(equal=False):
             denom = sum(1 if equal else g['weight'] for g in eligible)
             if not denom: return None
@@ -507,12 +558,18 @@ def aggregate(rows, predictions):
             return dict(zip(VALID, rates), net=100 * (rates[0] - rates[1]), disagreement=2 * min(rates[:2]))
         fixed, equal = score(), score(True)
         denom = sum(g['weight'] for g in eligible)
-        for g in groups: g['contribution'] = 100 * (g['bullish'] - g['bearish']) * g['weight'] / denom if denom else None
+        for g in groups:
+            g['contribution']=100*(g['bullish']-g['bearish'])*g['weight']/denom if denom and g['bullish'] is not None else None
         accounts = state['accounts']
         result.append({'date': day, 'weighted': fixed, 'equal': equal, 'categories': groups,
                        'units': state['units'], 'accounts': len(accounts), 'articles': len(state['articles']),
                        'unknown_rate': state['unknown']/state['units'], 'missing_rate': state['missing']/state['units'],
                        'top_account_share': max(accounts.values())/state['units'], 'targets': dict(state['targets']),
+                       'label_counts':{c:state['labels'][c] for c in LABELS},
+                       'market_counts':{m:state['markets'][m] for m in MARKETS},
+                       'included_units':sum(g['included_units'] for g in groups),
+                       'scorable_units':sum(g['scorable_units'] for g in groups),
+                       'excluded_units':state['units']-sum(g['included_units'] for g in groups),
                        'classification_complete': state['missing']==0})
     return result
 
@@ -593,32 +650,49 @@ def study(daily, prices, days):
 
 def build(db, a):
     versions, examples = set(), []
+    selected_examples=set(json.loads(Path(a.examples).read_text(encoding='utf-8'))) if getattr(a,'examples',None) else set()
+    reviewed_ids=set()
     # 分類索引用暫存SQLite，避免全量模型結果一次載入記憶體。
     with tempfile.TemporaryDirectory() as temp:
         with closing(sqlite3.connect(Path(temp)/'labels.sqlite')) as labels:
-            labels.execute('CREATE TABLE labels(id TEXT,hash TEXT,label TEXT,target TEXT,reason TEXT,PRIMARY KEY(id,hash))')
+            labels.execute('CREATE TABLE labels(id TEXT,hash TEXT,label TEXT,target TEXT,reason TEXT,market TEXT,PRIMARY KEY(id,hash))')
             if a.predictions and Path(a.predictions).exists():
                 for p in iter_jsonl(a.predictions):
                     validate_label(p)
                     versions.add((p['model'],p['backend'],p['prompt_version']))
-                    labels.execute('INSERT OR REPLACE INTO labels VALUES (?,?,?,?,?)',tuple(p[k] for k in ('id','input_hash','label','target','reason')))
+                    if p.get('self_reviewed'):reviewed_ids.add(p['id'])
+                    labels.execute('INSERT OR REPLACE INTO labels VALUES (?,?,?,?,?,?)',tuple(p[k] for k in ('id','input_hash','label','target','reason'))+(p.get('market','unspecified'),))
                 labels.commit()
             if len(versions)>1: raise ValueError('不可混用模型或提示詞版本')
+            if selected_examples and (len(selected_examples)!=12 or not selected_examples.issubset(reviewed_ids)):
+                raise ValueError('公開案例必須正好12個，且均已自我查核')
             class Lookup:
                 def get(self, key):
-                    p=labels.execute('SELECT label,target,reason FROM labels WHERE id=? AND hash=?',key).fetchone()
-                    return dict(zip(('label','target','reason'),p)) if p else None
+                    p=labels.execute('SELECT label,target,reason,market FROM labels WHERE id=? AND hash=?',key).fetchone()
+                    return dict(zip(('label','target','reason','market'),p)) if p else None
             lookup=Lookup()
             def source():
                 if not Path(a.input).exists(): return
                 for r in iter_jsonl(a.input):
-                    if len(examples)<20:
+                    if getattr(a,'examples',None) and r.get('id') in selected_examples:
                         p=lookup.get((r['id'],r['input_hash']))
-                        if p: examples.append({k:r[k] for k in ('date','title','text','post_id')}|p)
+                        if p: examples.append({k:r[k] for k in ('date','title','post_id')}|{'text':r['text'].replace('\n',' ')[:32]}|p)
                     yield r
             daily=aggregate(source(),lookup)
     gate = json.loads(Path(a.gate).read_text(encoding='utf-8')) if a.gate else {}
-    validated = bool(gate.get('passed') and versions == {(gate.get('model'), gate.get('backend'), gate.get('prompt_version'))})
+    assistant=any(v[1]=='assistant_session' for v in versions)
+    annotation={}
+    if assistant:
+        if not getattr(a,'annotation_report',None):raise ValueError('助理標記必須先嚴格匯入並附分類報告')
+        annotation=json.loads(Path(a.annotation_report).read_text(encoding='utf-8'))
+        if annotation.get('labels_sha256')!=file_hash(a.predictions) or annotation.get('source_sha256')!=file_hash(a.input) or annotation.get('independently_validated') is not False:
+            raise ValueError('分類匯入報告與目前資料不符')
+    days=calendar()
+    for row in daily:
+        pos=days.index(row['date'])
+        row['window_start']=row['date']+'T09:00:00+08:00'
+        row['window_end']=days[pos+1]+'T09:00:00+08:00' if pos+1<len(days) else None
+    validated = bool(not assistant and gate.get('passed') and versions == {(gate.get('model'), gate.get('backend'), gate.get('prompt_version'))})
     cov = coverage(db)
     manifest_row = db.execute('SELECT value FROM meta WHERE key="units_manifest"').fetchone()
     manifest = json.loads(manifest_row[0]) if manifest_row else {}
@@ -626,10 +700,42 @@ def build(db, a):
     ready = validated and synchronized and cov['traversal_complete'] and all(k in ('ok', 'deleted') for k in cov['posts_by_status']) and bool(daily) and all(r['classification_complete'] for r in daily)
     payload = {'version': VERSION, 'generated_at': dt.datetime.now(TZ).isoformat(), 'weights': WEIGHTS,
                'coverage': cov, 'daily': daily, 'models': [list(v) for v in versions],
-               'validation': {'passed': validated, 'research_ready': ready, 'units_synchronized': synchronized},
+               'validation': {'passed':validated,'independently_validated':validated,'research_ready':ready,
+                              'classification_complete':bool(daily) and all(r['classification_complete'] for r in daily),
+                              'units_synchronized':synchronized,'annotation_source':'assistant_session' if assistant else 'model_or_pending'},
                'research': study(daily, load_prices(), calendar()) if ready else {'split_date': None, 'rows': [], 'note': '資料遍歷、分類或模型門檻未完成，不產生歷史績效。'},
-               'examples': examples}
+               'annotation':annotation,'examples':examples}
+    validate_public_payload(payload)
     write_json(a.out, payload)
+
+
+def validate_public_payload(payload):
+    """發布用資料不含逐筆標記／帳號；敘述統計與驗證門檻分離。"""
+    for row in payload['daily']:
+        if sum(row['label_counts'].values())+round(row['missing_rate']*row['units'])!=row['units']:
+            raise ValueError('六類標記與未分類數量不相符')
+        if sum(row['market_counts'].values())!=sum(row['label_counts'].values()):raise ValueError('討論市場合計錯誤')
+        if row['included_units']+row['excluded_units']!=row['units']:raise ValueError('納入／排除數量不符')
+        if sum(c['units'] for c in row['categories'])!=row['units']:raise ValueError('類別單位數不符')
+        for c in row['categories']:
+            if c['included_units']+c['excluded_units']!=c['units']:raise ValueError('類別納入數錯誤')
+            if c['weight']==0 and c['included_units']!=0:raise ValueError('排除類別不得納入總分')
+        for name in ('weighted','equal'):
+            score=row[name]
+            if score and (abs(sum(score[c] for c in VALID)-1)>1e-9 or not -100<=score['net']<=100):raise ValueError('比例或淨值錯誤')
+        if row['weighted'] and abs(sum(c['contribution'] or 0 for c in row['categories'])-row['weighted']['net'])>1e-8:
+            raise ValueError('貢獻加總錯誤')
+    if payload['validation']['annotation_source']=='assistant_session' and (
+        payload['validation']['passed'] or payload['validation']['independently_validated'] or payload['validation']['research_ready'] or payload['research']['rows']):
+        raise ValueError('未獨立驗證的助理分類不得產生績效')
+    forbidden={'uid','context','body','pushes','source_index','human_label','human_target'}
+    def check(value):
+        if isinstance(value,dict):
+            if forbidden.intersection(value):raise ValueError('公開輸出含私人逐筆資料')
+            for v in value.values():check(v)
+        elif isinstance(value,list):
+            for v in value:check(v)
+    check(payload)
 
 
 def main():
@@ -656,9 +762,13 @@ def main():
     p = sub.add_parser('build', help='獨立JSON與歷史研究輸出')
     p.add_argument('--input', default=str(ROOT / 'research/push-sentiment/units.jsonl'))
     p.add_argument('--predictions'); p.add_argument('--gate'); p.add_argument('--out', default=str(ROOT / 'dashboard/data/push_sentiment.json'))
+    p.add_argument('--examples',help='經查核且允許公開的案例ID清單JSON；只輸出短摘錄')
+    p.add_argument('--annotation-report',help='分類匯入報告，只輸出彙總與非獨立查核狀態')
+    p=sub.add_parser('import-assistant',help='匯入已完成的逐筆助理標記；不產生獨立驗證門檻')
+    for name in ('input','labels','manifest','review-log','review-queue','initial-labels','out'):p.add_argument('--'+name,required=True)
     a = parser.parse_args()
-    if a.command in ('sample', 'classify', 'evaluate'):
-        return globals()[a.command](a)
+    if a.command in ('sample', 'classify', 'evaluate','import-assistant'):
+        return globals()[a.command.replace('-','_')](a)
     with closing(connect(a.db)) as db:
         if a.command == 'report': print(json.dumps(coverage(db), ensure_ascii=False, indent=2))
         elif a.command == 'fetch': fetch_posts(db, a)

@@ -241,3 +241,13 @@ python -I -X utf8 scripts/build_site.py dashboard site
 本機推送使用remote `pttemotion`；不要向原作者origin推送。Pages設定為GitHub Actions來源。`SITE_URL` 指向新網站，GA、GoatCounter及Search Console環境值均為空。原作來源與免責聲明仍保留。
 
 `snapshots/` 為明確版本化的網站發布輸入；不追蹤產出目錄 `dashboard/data/`、`site/`，也不追蹤原始推文資料庫或人工複核JSONL。若要更新發布資料，先在本機驗證並明確更新快照；推文研究尚未完成時保留未完成狀態。
+# 首批助理推文分類的重建（2026/12/08）
+
+首批已完成3035個凍結單位。不要重抓或重建units來覆蓋它們。本機私有檔案在`research/push-sentiment/first-batch/`，不提交Git；`scripts/assistant_push_review.py`只協助匯出分批閱讀及保存助理決策，不會自行分類。初判、自我查核前後與公開選例均留存。獨立匯入與彙總：
+
+```powershell
+python -I scripts/push_sentiment.py import-assistant --input research/push-sentiment/first-batch/frozen.jsonl --labels research/push-sentiment/first-batch/assistant-labels.jsonl --manifest research/push-sentiment/first-batch/manifest.json --review-log research/push-sentiment/first-batch/self-review.jsonl --review-queue research/push-sentiment/first-batch/review-queue.json --initial-labels research/push-sentiment/first-batch/initial-labels.jsonl --out research/push-sentiment/first-batch/imported-labels.jsonl
+python -I scripts/push_sentiment.py build --input research/push-sentiment/first-batch/frozen.jsonl --predictions research/push-sentiment/first-batch/imported-labels.jsonl --annotation-report research/push-sentiment/first-batch/imported-labels.jsonl.report.json --examples research/push-sentiment/first-batch/public-examples.json
+```
+
+核對後只將公開彙總`dashboard/data/push_sentiment.json`複製到`snapshots/2026-12-07/push_sentiment.json`；其餘七份快照不變。公開CI從快照重建，不需要API金鑰、模型或私人逐筆檔案。分類完成不解除獨立驗證及歷史研究門檻。

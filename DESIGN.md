@@ -248,6 +248,8 @@ Map: dashboard/pages/backtest.html
 Map: dashboard/pages/posts.html
 Map: dashboard/pages/method.html
 Full: .impeccable/design-full.md (read a section when you need its detail)
-## 私人推文研究頁
+## 推文研究頁
 
 沿用共用頁框、繁體中文、分隔線及等寬數字。多空淨值使用中性色線圖，不借用訊號燈色表示投資績效。缺資料保持空白並說明；資料品質與回溯研究限制放在結果附近。寬表限表格容器捲動，複核表單在手機換行。入口置於 PTT 趨勢頁，保留既有五項主導覽。
+
+首批單日樣本以文字摘要呈現加權／等權、分歧與類別貢獻，不畫趨勢線。頁首列分類與獨立驗證兩個狀態；結果附近顯示納入比例、缺類別及單篇類別權重集中。六類數量與討論市場分布分表呈現，12個案例用短摘錄、文章連結與理由，不顯示帳號。

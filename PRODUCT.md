@@ -68,6 +68,8 @@ The crowd itself is the instrument. The thermometer counts capitulation in PTT �
 3. Plain words for first-time visitors: every number is explained once, where it appears.
 4. Traceable: each figure links back to its definition, threshold, and data date.
 5. Equal on phone and desktop: the quick check works one-handed; the deep tables work on a wide screen.
-## 私人副本：推文多空情緒研究
+## PttEmotion 副本：推文多空情緒研究
 
 PTT 趨勢頁連到獨立的推文情緒研究頁。固定類別權重及等權結果並列；資料覆蓋、未知分類與人工複核先於績效。歷史回補與模型門檻未完成時顯示進度，不顯示研究績效；不改既有落底分數或鄉民恐慌溫度。
+
+首批為30篇、3035個分類單位的單日樣本。分類完成與獨立驗證分開；助理自我查核不得充當人工真值或獨立準確率。可公開描述統計、六類數量與12個短摘錄，不公開帳號或全份標記。總分含台股與海外市場，只代表已收錄文章的股票版整體市場情緒。全無有效分類的類別仍顯示；缺類別不補零；創作與公告不納總分。單日不畫歷史趨勢，未獨立驗證不得展示勝率、報酬或買賣訊號。

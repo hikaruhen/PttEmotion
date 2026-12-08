@@ -1,6 +1,6 @@
 {
   "version": "push-direction-v1",
-  "generated_at": "2026-12-07T18:41:01.984096+08:00",
+  "generated_at": "2026-12-08T09:18:39.071603+08:00",
   "weights": {
     "盤中閒聊": 3,
     "盤後閒聊": 3,
@@ -35,29 +35,342 @@
   "daily": [
     {
       "date": "2026-12-04",
-      "weighted": null,
-      "equal": null,
-      "categories": [],
+      "weighted": {
+        "bullish": 0.17288557822132788,
+        "bearish": 0.3726634474381725,
+        "neutral": 0.4544509743404997,
+        "net": -19.97778692168446,
+        "disagreement": 0.34577115644265577
+      },
+      "equal": {
+        "bullish": 0.14750631367956238,
+        "bearish": 0.32882983917854763,
+        "neutral": 0.52366384714189,
+        "net": -18.132352549898524,
+        "disagreement": 0.29501262735912476
+      },
+      "categories": [
+        {
+          "category": "公告",
+          "weight": 0,
+          "articles": 1,
+          "total_articles": 1,
+          "units": 164,
+          "label_counts": {
+            "bullish": 1,
+            "bearish": 0,
+            "neutral": 0,
+            "mixed": 0,
+            "unknown": 3,
+            "unrelated": 160
+          },
+          "scorable_units": 1,
+          "included_units": 0,
+          "excluded_units": 164,
+          "bullish": 1.0,
+          "bearish": 0.0,
+          "neutral": 0.0,
+          "contribution": 0.0
+        },
+        {
+          "category": "創作",
+          "weight": 0,
+          "articles": 0,
+          "total_articles": 2,
+          "units": 20,
+          "label_counts": {
+            "bullish": 0,
+            "bearish": 0,
+            "neutral": 0,
+            "mixed": 0,
+            "unknown": 1,
+            "unrelated": 19
+          },
+          "scorable_units": 0,
+          "included_units": 0,
+          "excluded_units": 20,
+          "bullish": null,
+          "bearish": null,
+          "neutral": null,
+          "contribution": null
+        },
+        {
+          "category": "心得",
+          "weight": 2,
+          "articles": 1,
+          "total_articles": 1,
+          "units": 143,
+          "label_counts": {
+            "bullish": 15,
+            "bearish": 37,
+            "neutral": 30,
+            "mixed": 2,
+            "unknown": 6,
+            "unrelated": 53
+          },
+          "scorable_units": 82,
+          "included_units": 82,
+          "excluded_units": 61,
+          "bullish": 0.18292682926829268,
+          "bearish": 0.45121951219512196,
+          "neutral": 0.36585365853658536,
+          "contribution": -7.665505226480837
+        },
+        {
+          "category": "情報",
+          "weight": 1,
+          "articles": 3,
+          "total_articles": 3,
+          "units": 181,
+          "label_counts": {
+            "bullish": 6,
+            "bearish": 37,
+            "neutral": 93,
+            "mixed": 0,
+            "unknown": 7,
+            "unrelated": 38
+          },
+          "scorable_units": 136,
+          "included_units": 136,
+          "excluded_units": 45,
+          "bullish": 0.04807692307692307,
+          "bearish": 0.27884615384615385,
+          "neutral": 0.6730769230769231,
+          "contribution": -3.2967032967032965
+        },
+        {
+          "category": "新聞",
+          "weight": 1,
+          "articles": 22,
+          "total_articles": 22,
+          "units": 2218,
+          "label_counts": {
+            "bullish": 277,
+            "bearish": 243,
+            "neutral": 954,
+            "mixed": 19,
+            "unknown": 96,
+            "unrelated": 629
+          },
+          "scorable_units": 1474,
+          "included_units": 1474,
+          "excluded_units": 744,
+          "bullish": 0.14039802059165724,
+          "bearish": 0.16420105909396734,
+          "neutral": 0.6954009203143754,
+          "contribution": -0.34004340717585874
+        },
+        {
+          "category": "盤中閒聊",
+          "weight": 3,
+          "articles": 1,
+          "total_articles": 1,
+          "units": 309,
+          "label_counts": {
+            "bullish": 54,
+            "bearish": 104,
+            "neutral": 89,
+            "mixed": 12,
+            "unknown": 35,
+            "unrelated": 15
+          },
+          "scorable_units": 247,
+          "included_units": 247,
+          "excluded_units": 62,
+          "bullish": 0.21862348178137653,
+          "bearish": 0.42105263157894735,
+          "neutral": 0.3603238866396761,
+          "contribution": -8.675534991324463
+        }
+      ],
       "units": 3035,
       "accounts": 1780,
       "articles": 30,
-      "unknown_rate": 0.0,
-      "missing_rate": 1.0,
+      "unknown_rate": 0.36079077429983525,
+      "missing_rate": 0.0,
       "top_account_share": 0.003953871499176277,
-      "targets": {},
-      "classification_complete": false
+      "targets": {
+        "stock": 403,
+        "market": 1350,
+        "other": 1017,
+        "sector": 265
+      },
+      "label_counts": {
+        "bullish": 353,
+        "bearish": 421,
+        "neutral": 1166,
+        "mixed": 33,
+        "unknown": 148,
+        "unrelated": 914
+      },
+      "market_counts": {
+        "taiwan": 1413,
+        "overseas": 518,
+        "cross_market": 112,
+        "unspecified": 992
+      },
+      "included_units": 1939,
+      "scorable_units": 1940,
+      "excluded_units": 1096,
+      "classification_complete": true,
+      "window_start": "2026-12-04T09:00:00+08:00",
+      "window_end": "2026-12-07T09:00:00+08:00"
     }
   ],
-  "models": [],
+  "models": [
+    [
+      "current-assistant-not-version-exposed",
+      "assistant_session",
+      "assistant-direction-v1"
+    ]
+  ],
   "validation": {
     "passed": false,
+    "independently_validated": false,
     "research_ready": false,
-    "units_synchronized": true
+    "classification_complete": true,
+    "units_synchronized": true,
+    "annotation_source": "assistant_session"
   },
   "research": {
     "split_date": null,
     "rows": [],
     "note": "資料遍歷、分類或模型門檻未完成，不產生歷史績效。"
   },
-  "examples": []
+  "annotation": {
+    "kind": "same_assistant_self_review",
+    "units": 3035,
+    "batches": 55,
+    "max_batch_size": 75,
+    "uncertain_checked": 262,
+    "stratified_sample_checked": 120,
+    "reviewed_units": 398,
+    "label_changes": 96,
+    "independently_validated": false,
+    "source_sha256": "4e999beb1c88e6cb75ee9ff395f2ab8f6aec9d68c1ebb12efa34233e04168fd2",
+    "annotation_version": "assistant-direction-v1",
+    "labels_sha256": "e9ae7ee6524b40d840cd911830a2c5262ce34cda03dcca5ea98af6f1d5df59b6"
+  },
+  "examples": [
+    {
+      "date": "2026-12-04",
+      "title": "[情報] 2357 華碩 回應證交所詢問，澄清外國媒體",
+      "post_id": "M.1796535371.A.B9E",
+      "text": "要破千了",
+      "label": "bullish",
+      "target": "stock",
+      "reason": "預期華碩股價突破千元，屬個股看多",
+      "market": "taiwan"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "[新聞] 快訊／輝達AI伺服器停出貨風波！　華碩",
+      "post_id": "M.1796537244.A.C91",
+      "text": "12月4萬  1月3萬  2月2萬QQ",
+      "label": "bearish",
+      "target": "market",
+      "reason": "預期指數從四萬逐月降至三萬、兩萬",
+      "market": "taiwan"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "[情報] 2324仁寶：本公司一向嚴格遵循各國出口管制",
+      "post_id": "M.1796537392.A.6B8",
+      "text": "一根再說",
+      "label": "unknown",
+      "target": "stock",
+      "reason": "一根未說明漲跌方向，鄰近留言也無法確定",
+      "market": "taiwan"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Re: [新聞] 黃仁勳場內拷打 美媒意外捧紅麻省理工議",
+      "post_id": "M.1796537991.A.C98",
+      "text": "只要開源就會越來越好用，很多人的腦袋一下子是轉不 過來的，美國繼",
+      "label": "mixed",
+      "target": "sector",
+      "reason": "看好開源發展、看壞閉源商業前景，產業內方向不同",
+      "market": "overseas"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "[新聞] 輝達承認內控疏失！台股週一開盤恐補跌",
+      "post_id": "M.1796539727.A.DC4",
+      "text": "台股世界強，記住這點就夠了 只有上漲跟暴漲兩種答案",
+      "label": "bullish",
+      "target": "market",
+      "reason": "直接表示台股只有上漲或暴漲兩種答案",
+      "market": "taiwan"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "[新聞] Anthropic、OpenAI發布聯合聲明！承諾加",
+      "post_id": "M.1796540655.A.B65",
+      "text": "比特幣GG私密達",
+      "label": "bearish",
+      "target": "other",
+      "reason": "認為比特幣前景不佳，對象為加密資產",
+      "market": "overseas"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "[新聞] 擴充護盤銀彈！立院財委會明審查 國安基2",
+      "post_id": "M.1796559321.A.8DB",
+      "text": "以經驗 我猜前幾天漲 後幾天跌到爽? 明天先撿後賣",
+      "label": "mixed",
+      "target": "market",
+      "reason": "預期先漲後跌，無單一時間尺度方向",
+      "market": "taiwan"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "[創作] 飄洋過海來看你-娃娃(金智娟)   改編自",
+      "post_id": "M.1796564275.A.DC2",
+      "text": "這首歌推呀",
+      "label": "unrelated",
+      "target": "other",
+      "reason": "稱讚歌曲，不代表市場看多",
+      "market": "unspecified"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "[心得] 這週被教訓了",
+      "post_id": "M.1796564922.A.2E3",
+      "text": "這個不是未實現-5100，是交割金額5100",
+      "label": "neutral",
+      "target": "stock",
+      "reason": "說明交割金額與未實現損益的差別，未表達多空",
+      "market": "taiwan"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "[心得] 這週被教訓了",
+      "post_id": "M.1796564922.A.2E3",
+      "text": "反一應該會贏吧？！",
+      "label": "bearish",
+      "target": "market",
+      "reason": "看好反向ETF獲利，對應的是看空大盤",
+      "market": "taiwan"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "[閒聊] 2026/12/07 盤中閒聊",
+      "post_id": "M.1796603408.A.B97",
+      "text": "豬都知道會去摸年線 摸到年線 再來入場！ 等等大盤摸到年線買 聯",
+      "label": "mixed",
+      "target": "market",
+      "reason": "主張先做空至年線再轉做多，保留時間上的雙向判斷",
+      "market": "taiwan"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "[創作] 股版閒聊彈幕",
+      "post_id": "M.1796604929.A.1CA",
+      "text": "都是閒聊影響我！！！！！！",
+      "label": "unrelated",
+      "target": "other",
+      "reason": "對閒聊工具的玩笑，未表達投資方向",
+      "market": "unspecified"
+    }
+  ]
 }

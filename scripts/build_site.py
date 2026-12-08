@@ -322,7 +322,10 @@ if sentiment_file.exists():
 else:
     Path(OUT, 'data', 'push_sentiment.json').write_text(json.dumps({
         'version': 'push-direction-v1', 'daily': [], 'coverage': {}, 'weights': {},
-        'models': [], 'examples': [], 'research': {'rows': [], 'split_date': None}
+        'models': [], 'examples': [], 'annotation': {},
+        'validation': {'classification_complete': False, 'independently_validated': False,
+                       'research_ready': False, 'annotation_source': 'none'},
+        'research': {'rows': [], 'split_date': None}
     }), encoding='utf-8')
 
 # 找不到的網址：GitHub Pages 對這個網站底下任何找不到的路徑都回這一頁（可能在任何一層），所以用 <base> 讓連結都從網站根目錄算。

@@ -2,6 +2,8 @@
  .ps-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; margin:16px 0; }
  .ps-grid p { margin:0; border-top:1px solid var(--rule); padding:12px 0; }
  .ps-grid strong { display:block; font-size:1.5rem; font-variant-numeric:tabular-nums; }
+ .ps-summary { border-left:3px solid var(--ink); padding:12px 16px; background:var(--panel-2); line-height:1.8; font-variant-numeric:tabular-nums; }
+ .ps-example { border-top:1px solid var(--rule); padding:12px 0; overflow-wrap:anywhere; }
  .ps-scroll { overflow:auto; max-width:100%; }
  #ps-chart { width:100%; height:220px; color:var(--ink); }
  #ps-chart polyline { fill:none; stroke:currentColor; stroke-width:2; }
@@ -17,26 +19,39 @@
 <div class="lb-pagehead"><div class="lb-wrap">
  <p class="lb-cap"><a href="trend/">回 PTT 趨勢</a> · PttEmotion 研究副本</p>
  <h1>推文多空情緒</h1>
- <p class="lb-lede">先看大家預期漲或跌，再研究情緒與行情的關係。推、噓與箭頭不直接代表多空。</p>
+ <p class="lb-lede">已收錄文章的股票版整體市場情緒，含台股及海外市場。AI 分類尚未獨立驗證，不代表台股預測或當日全版情緒。</p>
 </div></div>
 <div class="lb-wrap lb-main">
  <section class="lb-sec"><h2>研究進度與資料覆蓋</h2>
   <p id="ps-status" role="status">正在讀取研究資料…</p>
+  <p id="ps-validation-status"></p>
   <div id="ps-coverage" class="ps-grid"></div>
+  <p id="ps-window" class="lb-cap"></p>
+  <p id="ps-audit" class="lb-cap"></p>
+  <details><summary>資料回補範圍</summary><p id="ps-archive-status"></p></details>
   <p class="lb-cap">目標期間 2019/03/01–2026/12/07。現時回補不能復原刪文、被移除的推文或當年的文章版本；年份無法判定者不計分。缺資料不等於中性。</p>
  </section>
- <section class="lb-sec"><h2>每日情緒與類別貢獻</h2>
+ <section class="lb-sec"><h2 id="ps-analysis-title">單日樣本分析與類別貢獻</h2>
   <div class="ps-controls"><label>加權方式 <select id="ps-scheme"><option value="weighted">固定類別權重</option><option value="equal">類別等權對照</option></select></label>
    <label>日期 <select id="ps-day" aria-label="選擇研究交易日"></select></label></div>
-  <p id="ps-reading" role="status"></p>
+  <p id="ps-reading" class="ps-summary" role="status"></p>
+  <p id="ps-comparison"></p>
+  <p id="ps-sample-limit" class="lb-cap"></p>
   <svg id="ps-chart" viewBox="0 0 900 220" role="img" aria-label="多空淨值歷史走勢；下方日期選單提供逐日數值"></svg>
   <p class="lb-cap">多空淨值＝100 ×（樂觀率－悲觀率），−100 至 +100；不代表上漲機率。分歧＝2 × 樂觀率與悲觀率的較小者。各帳號在同文章、同交易日先合併，再依文章、類別逐層平均。</p>
   <p class="lb-cap">固定權重：盤中／盤後閒聊各3；其他市場閒聊、心得、標的各2；新聞、情報、請益各1。其餘類別只觀察、不納總分。等權對照將這些有效類別各設為1；權重是研究假設，尚未證明哪類更可靠。</p>
-  <div class="ps-scroll"><table class="ps-table"><thead><tr><th>類別</th><th>權重</th><th>有效文章</th><th>樂觀</th><th>悲觀</th><th>中性</th><th>淨值貢獻</th></tr></thead><tbody id="ps-categories"></tbody></table></div>
+  <div class="ps-scroll"><table class="ps-table"><caption>類別貢獻；文章數為有樂觀／悲觀／中性分類的篇數 ÷ 總篇數</caption><thead><tr><th>類別</th><th>權重</th><th>單位</th><th>文章</th><th>納入</th><th>排除</th><th>樂觀</th><th>悲觀</th><th>中性</th><th>淨值貢獻</th></tr></thead><tbody id="ps-categories"></tbody></table></div>
   <p id="ps-quality" class="lb-cap"></p>
+  <h3>六類標記數</h3>
+  <p class="lb-cap">這是逐單位的原始數量，與逐文章、逐類別加權後的比例不同；混合、不明、無關不併入中性。</p>
+  <div class="ps-scroll"><table class="ps-table"><thead><tr><th>標記</th><th>單位數</th><th>占全部單位</th></tr></thead><tbody id="ps-label-counts"></tbody></table></div>
+  <details><summary>各類文章的六類標記數</summary><div id="ps-category-counts"></div></details>
+  <h3>討論市場</h3>
+  <div class="ps-scroll"><table class="ps-table"><thead><tr><th>市場</th><th>單位數</th><th>占全部單位</th></tr></thead><tbody id="ps-market-counts"></tbody></table></div>
+  <p class="lb-cap">未明市場包含沒有市場對象的閒聊，不能解讀為另一個市場的多空。</p>
  </section>
  <section class="lb-sec"><h2>歷史研究</h2>
-  <p id="ps-research-note">尚無通過人工複核與模型評估的歷史結果。</p>
+  <p id="ps-research-note">首批只公開描述統計：未經獨立驗證、歷史覆蓋不足，勝率、報酬、買賣訊號與有效性結論均未解鎖。</p>
   <div class="ps-scroll"><table class="ps-table"><thead><tr><th>方式／指數</th><th>期間／情緒</th><th>持有日</th><th>樣本</th><th>平均報酬</th><th>95%區間</th></tr></thead><tbody id="ps-research"></tbody></table></div>
   <p class="lb-cap">極端情緒使用此前250筆有效觀測的P5／P95，連續極端日合併事件；次一交易日收盤進場。前60%日期供探索，後40%保留驗證，區間採60交易日區塊重抽樣。尚未完整抓取或分類時不展示績效。</p>
  </section>

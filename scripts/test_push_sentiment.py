@@ -20,6 +20,54 @@ def label(id, value):
 
 
 class SentimentTests(unittest.TestCase):
+    def test_public_pilot_acceptance(self):
+        data=json.loads((s.ROOT/'snapshots/2026-12-07/push_sentiment.json').read_text(encoding='utf-8'))
+        s.validate_public_payload(data)
+        self.assertTrue(data['validation']['classification_complete'])
+        self.assertFalse(data['validation']['independently_validated'])
+        self.assertFalse(data['validation']['research_ready'])
+        self.assertEqual(data['research']['rows'],[])
+        self.assertEqual(len(data['examples']),12)
+        self.assertEqual(len(data['daily']),1)
+        day=data['daily'][0]
+        self.assertEqual((day['units'],day['articles'],day['date']),(3035,30,'2026-12-04'))
+        self.assertEqual(day['label_counts'],dict(bullish=353,bearish=421,neutral=1166,mixed=33,unknown=148,unrelated=914))
+        self.assertEqual(day['included_units'],1939)
+        self.assertAlmostEqual(day['weighted']['net'],-19.9777869217)
+        self.assertEqual(sum(g['total_articles'] for g in day['categories']),30)
+        data['research']['rows']=[{'n':1}]
+        with self.assertRaisesRegex(ValueError,'績效'):s.validate_public_payload(data)
+
+    def test_excluded_categories_and_tags(self):
+        rows=[unit('a'),unit('b','創作','b'),unit('c','公告','c')]
+        labels=[label('a','neutral'),label('b','unknown'),label('c','bullish')]
+        day=s.aggregate(rows,labels)[0]
+        self.assertEqual(len(day['categories']),3)
+        self.assertEqual(day['included_units'],1)
+        self.assertEqual(day['weighted']['neutral'],1)
+        self.assertEqual(day['weighted']['net'],0)
+        self.assertIsNone(next(g for g in day['categories'] if g['category']=='創作')['bullish'])
+        rows[0]['tag']='噓'
+        self.assertEqual(s.aggregate(rows,labels)[0]['weighted'],day['weighted'])
+        rows[0]['tag']='推'
+        self.assertEqual(s.aggregate(rows,labels)[0]['weighted'],day['weighted'])
+
+    def test_assistant_import_rejects_bad_labels(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp)
+            a=argparse.Namespace(**{k:root/(k+'.jsonl') for k in ('input','labels','manifest','review_log','review_queue','initial_labels','out')})
+            s.write_jsonl(a.input,[unit('a')])
+            a.manifest.write_text(json.dumps(dict(source_sha256=s.file_hash(a.input),units=1,articles=1,annotation_version='fixture')),encoding='utf-8')
+            a.review_queue.write_text(json.dumps(dict(queue=[],uncertain=[],sample=[])),encoding='utf-8')
+            s.write_jsonl(a.review_log,[])
+            p=dict(label('a','neutral'),market='taiwan',backend='assistant_session',annotation_version='fixture',independent_validation=False,batch=1,source_index=0)
+            s.write_jsonl(a.initial_labels,[p]);s.write_jsonl(a.labels,[p]);s.import_assistant(a)
+            self.assertFalse(json.loads(Path(str(a.out)+'.report.json').read_text())['independently_validated'])
+            for bad in ([],[p,p],[dict(p,input_hash='bad')],[dict(p,human_label='neutral')],[dict(p,independent_validation=True)]):
+                with self.subTest(bad=bad):
+                    s.write_jsonl(a.labels,bad)
+                    with self.assertRaises(ValueError):s.import_assistant(a)
+
     def test_push_with_link_and_arrow(self):
         raw = '<div class="push"><span class="hl push-tag">→ </span><span class="push-userid">id</span><span class="push-content">: 明天漲 <a href="https://example.org">連結</a> &amp; 資料</span><span class="push-ipdatetime"> 01/02 10:00</span></div>'
         self.assertEqual(s.parse_pushes(raw), [('→','id',': 明天漲 連結 & 資料','01/02 10:00')])
